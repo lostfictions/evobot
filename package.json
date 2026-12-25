@@ -20,7 +20,7 @@
   "dependencies": {
     "@napi-rs/canvas": "^1.2.1",
     "@sentry/node": "^11.28.0",
-    "twoot": "0.5.0",
+    "twoot": "0.5.1",
     "znv": "^1.0.0",
     "zod": "^4.6.7"
   },

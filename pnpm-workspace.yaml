@@ -11,3 +11,6 @@ verifyDepsBeforeRun: false
 
 allowBuilds:
   sharp: true
+
+minimumReleaseAgeExclude:
+  - twoot
