@@ -1,0 +1,39 @@
+/* eslint-disable node/no-process-env */
+import * as Sentry from "@sentry/node";
+import { parseEnv, z } from "znv";
+
+const isDev = process.env["NODE_ENV"] !== "production";
+
+export const { MASTODON_TOKEN, BSKY_USERNAME, BSKY_PASSWORD, SENTRY_DSN } = parseEnv(process.env, {
+  MASTODON_TOKEN: {
+    schema: z.string().min(1),
+    defaults: { development: "_" },
+  },
+  BSKY_USERNAME: {
+    schema: z.string().min(1),
+    defaults: { development: "_" },
+  },
+  BSKY_PASSWORD: {
+    schema: z.string().min(1),
+    defaults: { development: "_" },
+  },
+  SENTRY_DSN: {
+    schema: z.string().min(1).optional(),
+  },
+});
+
+export const MASTODON_SERVER = "https://mastodon.social";
+
+if (!SENTRY_DSN && !isDev) {
+  console.warn(`Sentry DSN is invalid! Error reporting to Sentry will be disabled.`);
+} else {
+  Sentry.init({
+    dsn: SENTRY_DSN,
+    environment: isDev ? "dev" : "prod",
+    integrations: [
+      Sentry.captureConsoleIntegration({
+        levels: ["warn", "error", "debug", "assert"],
+      }),
+    ],
+  });
+}

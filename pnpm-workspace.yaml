@@ -1,0 +1,13 @@
+minimumReleaseAge: 4320 # 3 days
+
+strictDepBuilds: true
+
+trustPolicy: no-downgrade
+trustPolicyIgnoreAfter: 8640 # 6 days
+
+blockExoticSubdeps: true
+
+verifyDepsBeforeRun: false
+
+allowBuilds:
+  sharp: true

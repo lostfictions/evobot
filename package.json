@@ -1,0 +1,35 @@
+{
+  "name": "evobot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "a bot that posts random evo search for eden images to mastodon and bsky.",
+  "license": "AGPL-3.0",
+  "type": "module",
+  "main": "dist/main.js",
+  "scripts": {
+    "start": "NODE_ENV=production node src/main.ts",
+    "dev": "NODE_ENV=development node src/main.ts -- local",
+    "debug-creatures": "node src/debug-creatures.ts",
+    "debug-scenes": "node src/debug-scenes.ts",
+    "test": "pnpm run --no-bail '/^test:/'",
+    "test:ts": "tsc --noEmit",
+    "test:lint": "oxlint",
+    "test:fmt": "oxfmt --check",
+    "fmt": "oxfmt"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "@sentry/node": "^11.28.0",
+    "twoot": "0.5.0",
+    "znv": "^1.0.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
+    "oxlint-tsgolint": "^7.1.2000",
+    "typescript": "^7.0.2"
+  },
+  "packageManager": "pnpm@11.29.1+sha512.c13adfdbf6ba9addb9714ca4dc9538819d49c16ed3f142ff1d509c259df825378f6884aa6c673b0c67ded5d08e7ca5e052393a4d638f72ef3981472989836c73"
+}

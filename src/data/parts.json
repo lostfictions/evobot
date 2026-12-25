@@ -1,0 +1,2437 @@
+{
+  "sheetColours": "#ce0000 #a5a5ff #7373b5 #42397b #181839 #fffff7 #bdbdbd #5a5a5a #efde9c #ada573 #6b6342 #393129",
+  "palettes": [
+    "#ce0000 #b5b5bd #637373 #21524a #102929 #213918 #527b42 #94b55a #733100 #bd6300 #de8c18 #ffbd5a",
+    "#ce0000 #b5d66b #848431 #734a00 #392100 #ffffff #adadad #5a5a5a #fff79c #d6b531 #b56b00 #734a00",
+    "#ce0000 #dea5ad #9c6373 #5a295a #290031 #ffffff #adadad #5a5a5a #ffd67b #e78418 #844a00 #391000",
+    "#ce0000 #ffa57b #ce6b4a #8c3121 #390000 #fffff7 #bdbdbd #5a5a5a #ffe75a #d6a539 #946300 #5a3900",
+    "#ce0000 #ffce73 #ce7b21 #733100 #391000 #fffff7 #bdbdbd #5a5a5a #ce9cff #9c4aa5 #5a2963 #390831",
+    "#ce0000 #a5a5ff #7373b5 #42397b #181839 #fffff7 #bdbdbd #5a5a5a #efde9c #ada573 #6b6342 #393129",
+    "#ce0000 #6bb5ef #296b73 #00314a #081829 #fffff7 #bdbdbd #5a5a5a #a5ffc6 #5aa57b #426342 #213129",
+    "#0084a5 #ffd69c #bd7b29 #6b2110 #004a39 #6b2110 #bd7b29 #ffd69c #001029 #730863 #ce5a94 #ffceef",
+    "#d60000 #d66bde #7b1884 #4a1031 #6b0000 #4a1031 #7b1884 #d66bde #311008 #732942 #c66b39 #f7ce7b",
+    "#31424a #bde773 #638c6b #31424a #081029 #315210 #7ba55a #bde773 #312110 #524229 #947b39 #f7d6a5",
+    "#634208 #ffc66b #c67329 #634208 #4a2100 #634208 #c67329 #ffc66b #082910 #294a29 #6b7b31 #84e78c",
+    "#bd4ac6 #e7bda5 #8c6318 #4a2108 #630852 #4a2108 #8c6318 #e7bda5 #001029 #215a42 #4aa57b #ceefd6",
+    "#528c29 #ced684 #945273 #392142 #214200 #392142 #945273 #ced684 #310800 #6b2900 #ad5a00 #ff9c31",
+    "#4a2108 #ffc65a #b56318 #6b3108 #180000 #4a2108 #b56318 #ffc65a #102100 #215a08 #63a539 #d6ef7b",
+    "#393131 #cec6bd #7b6b6b #393131 #181818 #393131 #7b6b6b #cec6bd #102129 #214a5a #638494 #a5dede",
+    "#ce0000 #84c6ff #398cc6 #18427b #002131 #ffbd5a #315221 #8cad52 #310829 #633963 #bd7bb5 #efcee7",
+    "#ce0000 #d6b5bd #84738c #42394a #102129 #ffbd5a #315221 #8cad52 #182108 #525a10 #a59429 #e7de84",
+    "#ce0000 #efadd6 #b5638c #6b184a #391018 #ffbd5a #315221 #8cad52 #310818 #843942 #d68c73 #ffcea5",
+    "#ce0000 #8cc6bd #9463a5 #6b3952 #291808 #ffbd5a #315221 #8cad52 #310000 #842921 #ce6b5a #efde94",
+    "#ce0000 #ffdea5 #e78c29 #8c395a #210829 #ffbd5a #315221 #8cad52 #082108 #526b10 #8cad4a #d6ff94",
+    "#ce0000 #ffd6c6 #ad8c4a #734a18 #082110 #ffbd5a #315221 #8cad52 #290800 #632910 #c66352 #ffcea5",
+    "#ce0000 #c6d6d6 #7b84a5 #395252 #391008 #ffbd5a #315221 #8cad52 #311000 #6b4200 #ad9439 #efef9c",
+    "#ce0000 #cee7b5 #639452 #104239 #102110 #ffbd5a #315221 #8cad52 #311000 #6b4200 #ad9439 #efef9c",
+    "#ce0000 #b5b5bd #637373 #185242 #082918 #ffbd5a #315221 #8cad52 #210018 #631863 #a56b9c #e7ceff",
+    "#ce0000 #f7bd5a #b56318 #7b2108 #391008 #ffbd5a #315221 #8cad52 #391808 #733918 #b58463 #ffffff",
+    "#ce0000 #ffc673 #9c735a #6b2952 #180821 #ffbd5a #315221 #8cad52 #210829 #632952 #ce6b73 #ffd6bd",
+    "#ce0000 #b5d673 #527b31 #294a18 #102100 #ffbd5a #315221 #8cad52 #311010 #735229 #a59463 #ffcea5",
+    "#ce0000 #c6deb5 #738c5a #424a39 #292918 #ffbd5a #315221 #8cad52 #422100 #6b4200 #bda54a #efef9c",
+    "#ce0000 #c69ca5 #7b6b84 #422952 #291029 #ffbd5a #315221 #8cad52 #081829 #63424a #84846b #d6d6bd",
+    "#ce0000 #efce9c #a58c52 #525229 #212918 #ffbd5a #315221 #8cad52 #311000 #6b4200 #c67b18 #ffde94",
+    "#ce0000 #f7ce94 #a5734a #734229 #391808 #ffc652 #315221 #94b552 #182118 #63424a #ad8c39 #f7ef9c",
+    "#ce0000 #ffc663 #9c845a #5a425a #101829 #ffc652 #315221 #94b552 #290000 #7b2900 #ce7b29 #ffde9c",
+    "#ce0000 #ffcee7 #8c847b #523963 #181029 #ffbd5a #315221 #8cad52 #311808 #6b4a29 #ce8c63 #ffd69c",
+    "#ce0000 #dec694 #8c7b5a #5a315a #180829 #ffbd5a #315221 #8cad52 #210829 #634252 #ce949c #ffe7d6",
+    "#ce0000 #ffd6a5 #73947b #524a29 #291810 #ffbd5a #315221 #8cad52 #311808 #6b4a29 #ce8c63 #ffd69c",
+    "#ce0000 #ffd6a5 #bd8410 #7b315a #391029 #ffbd5a #315221 #8cad52 #210829 #6b295a #ce73a5 #ffd69c",
+    "#ce0000 #cee78c #c67bad #425231 #102110 #ffbd5a #315221 #8cad52 #210018 #632163 #bd638c #ffc6de",
+    "#ce0000 #efc6de #9463a5 #6b3952 #291808 #ffbd5a #315221 #8cad52 #310000 #843100 #d66b18 #ffde6b",
+    "#ce0000 #a5deb5 #428484 #184252 #002929 #ffbd5a #315221 #8cad52 #002108 #296339 #7bad63 #bdef7b",
+    "#ce0000 #c69ca5 #7b6b84 #422952 #291029 #ffbd5a #315221 #8cad52 #081829 #39527b #6b9cbd #bdeff7",
+    "#ce0000 #e79c8c #a55a31 #7b2921 #311808 #ffbd5a #315221 #8cad52 #312910 #525242 #9c947b #ffefde",
+    "#ce0000 #dec6c6 #847b63 #52315a #210829 #ffbd5a #315221 #8cad52 #310000 #734210 #b57339 #ffde6b",
+    "#ce0000 #cecead #9c845a #5a425a #101829 #ffbd5a #315221 #8cad52 #210829 #632952 #ce6b73 #ffc6ad",
+    "#ce0000 #ffa57b #c65231 #8c0000 #310000 #ffbd5a #315221 #8cad52 #101008 #214a31 #4a846b #b5ce8c",
+    "#ce0000 #ff9cde #c6527b #522952 #210029 #ffbd5a #315221 #8cad52 #101008 #842910 #ce524a #f7ce8c",
+    "#ce0000 #efc652 #9c7318 #633110 #311000 #ffbd5a #315221 #8cad52 #311008 #9c2908 #d67318 #ffd69c",
+    "#ce0000 #c6ce7b #847b4a #5a3921 #310000 #ffbd5a #315221 #8cad52 #081800 #185229 #4a8463 #a5efc6",
+    "#ce0000 #decebd #947b5a #633118 #310000 #ffbd5a #315221 #8cad52 #210800 #6b3110 #b57b21 #ffde6b",
+    "#ce0000 #f7d684 #bd6b84 #4a5229 #182108 #ffbd5a #315221 #8cad52 #081808 #525a08 #8cad31 #deff94",
+    "#ce0000 #ef8c29 #bd4a18 #731808 #290800 #ffbd5a #315221 #8cad52 #081010 #21394a #638c94 #c6dee7",
+    "#ce0000 #efa563 #9c6b63 #524210 #082121 #ffbd5a #315221 #8cad52 #181010 #4a4a4a #9c9c94 #efefe7",
+    "#ce0000 #8cd663 #6b8429 #5a4218 #311010 #8cd663 #6b8429 #5a4218 #101818 #52425a #9c848c #ced6c6",
+    "#ce0000 #ffd66b #d67310 #7b4210 #391800 #ffd66b #d67310 #7b4210 #101021 #5a395a #ad8c8c #f7d6c6",
+    "#ffb55a #b5d639 #846b08 #392910 #a55218 #000000 #5a1052 #e7a5ef #b5d639 #846b08 #392910 #8c429c",
+    "#ce0000 #ffbd5a #c67321 #843910 #391008 #ffbd5a #315221 #8cad52 #292118 #525252 #9c9494 #ffffff",
+    "#ce0000 #ffd694 #ad9494 #6b3963 #290829 #ffbd5a #315221 #8cad52 #210829 #632952 #ce6b73 #ffc6ad",
+    "#ce0000 #d6b5a5 #947b6b #5a4229 #312118 #d6b5a5 #947b6b #5a4229 #102110 #4a5221 #b59442 #efde94",
+    "#ce0000 #f7c663 #948439 #633921 #311818 #f7c663 #948439 #633921 #101021 #5a4252 #7b8c52 #d6de94",
+    "#ce0000 #e7bdad #94736b #63296b #291039 #e7bdad #94736b #63296b #210829 #632952 #ce6b73 #ffc6ad",
+    "#ce0000 #f7ce6b #ad6373 #4a4a10 #310021 #f7ce6b #ad6373 #4a4a10 #310000 #843100 #d66b18 #ffde6b",
+    "#ce0000 #94d6ad #528473 #18425a #002129 #94d6ad #528473 #18425a #311808 #7b4218 #b59c42 #e7e76b",
+    "#ce0000 #ff9cc6 #9c4a7b #4a2952 #290829 #ff9cc6 #9c4a7b #4a2952 #311808 #734218 #c68431 #f7d66b",
+    "#ce0000 #efad5a #bd6b21 #843910 #391008 #ffbd5a #315221 #8cad52 #311800 #634a29 #ad8463 #ffdea5",
+    "#ce0000 #ffad5a #bd6321 #733910 #311008 #ffbd5a #315221 #8cad52 #311000 #6b4200 #ad9439 #efef9c",
+    "#ce0000 #f7ad84 #8c6b52 #5a3921 #311000 #ffbd5a #315221 #8cad52 #311800 #634a29 #ad8463 #ffdea5",
+    "#ce0000 #f7a54a #9c5a18 #632900 #310000 #ffbd5a #315221 #8cad52 #311800 #634a29 #ad8463 #ffdea5",
+    "#ce0000 #deb56b #8c6b31 #6b3108 #311008 #ffbd5a #315221 #8cad52 #311000 #6b4200 #ad9439 #efef9c",
+    "#ce0000 #e7dece #a59c94 #5a5252 #312121 #ffbd5a #315221 #8cad52 #311000 #6b4200 #ad9439 #efef9c",
+    "#ce0000 #de9463 #944221 #5a2910 #311000 #ffbd5a #315221 #8cad52 #082108 #526b10 #8cad4a #d6ff94",
+    "#ce0000 #bda57b #7b6342 #4a3129 #181010 #ffbd5a #315221 #8cad52 #292118 #525252 #9c9494 #ffffff",
+    "#ce0000 #dec6a5 #a58c63 #634221 #312110 #ffbd5a #315221 #8cad52 #082108 #526b10 #8cad4a #d6ff94",
+    "#ce0000 #adced6 #638c7b #4a5231 #002910 #ffbd5a #315221 #8cad52 #311800 #634a29 #ad8463 #ffdea5",
+    "#ce0000 #c67b4a #8c4221 #4a2110 #180800 #ffffff #bdbdbd #848484 #525252 #313131 #181818 #000000",
+    "#ce0000 #ffd6a5 #f79442 #b54a21 #5a2910 #a5a5a5 #636363 #393939 #e78c42 #b56321 #6b2900 #000000",
+    "#ce0000 #ffb56b #f77331 #ad4a21 #4a2110 #a5a5a5 #636363 #393939 #ef944a #bd6b21 #7b3908 #311800"
+  ],
+  "frames": {
+    "fish small": {
+      "weight": 5,
+      "habitat": "water",
+      "joints": {
+        "body": { "at": [0, 0], "type": "fish small" },
+        "legs": { "at": [-4, -10], "type": "fish small" },
+        "tail": { "at": [-4, -13], "type": "fish" },
+        "head": { "at": [4, -9], "type": "wide" },
+        "fin": { "at": [0, -10], "type": "fish small", "chance": 0.4 }
+      },
+      "order": ["horn", "crest", "head", "crest", "tail", "fin", "legs", "body"]
+    },
+    "fish small land": {
+      "weight": 2,
+      "habitat": "land",
+      "joints": {
+        "body": { "at": [0, 0], "type": "fish small" },
+        "legs": { "at": [-4, -10], "type": "fish small land" },
+        "tail": { "at": [-4, -12], "type": "fish" },
+        "head": { "at": [4, -9], "type": "wide" },
+        "fin": { "at": [0, -10], "type": "fish small", "chance": 0.4 }
+      },
+      "order": ["horn", "crest", "head", "crest", "tail", "fin", "legs", "body"]
+    },
+    "amphibian small": {
+      "weight": 5,
+      "habitat": "land",
+      "joints": {
+        "body": { "at": [0, 0], "type": "amphibian small" },
+        "legs": { "at": [0, -16], "type": "amphibian small" },
+        "tail": { "at": [-5, -13], "type": "amphibian" },
+        "head": { "at": [6, -11], "type": "wide" },
+        "fin": { "at": [0, -14], "type": "amphibian small", "chance": 0.4 }
+      },
+      "order": ["horn", "crest", "head", "crest", "tail", "fin", "legs", "body"]
+    },
+    "reptile small": {
+      "weight": 5,
+      "habitat": "land",
+      "joints": {
+        "body": { "at": [0, 0], "type": "reptile small" },
+        "legs": { "at": [0, -16], "type": "reptile small" },
+        "tail": { "at": [-8, -13], "type": "quadruped" },
+        "head": { "at": [7, -14], "type": "wide" },
+        "fin": { "at": [-4, -12], "type": "reptile small", "chance": 0.4, "unless": "wings" }
+      },
+      "order": ["horn", "crest", "head", "crest", "tail", "fin", "legs", "body"]
+    },
+    "reptile small necked": {
+      "weight": 3,
+      "habitat": "land",
+      "joints": {
+        "body": { "at": [0, 0], "type": "reptile small necked" },
+        "neck": { "at": [-8, -16], "type": "reptile small" },
+        "legs": { "at": [0, -16], "type": "reptile small necked" },
+        "tail": { "at": [-8, -13], "type": "quadruped" },
+        "head": { "at": [3, -30], "type": "narrow" },
+        "fin": { "at": [-6, -10], "type": "reptile small necked", "chance": 0.4, "unless": "wings" }
+      },
+      "order": ["horn", "crest", "head", "crest", "tail", "fin", "neck", "legs", "body"]
+    },
+    "mammal small": {
+      "weight": 6,
+      "habitat": "land",
+      "joints": {
+        "body": { "at": [0, 0], "type": "mammal small" },
+        "legs": { "at": [0, -16], "type": "mammal small" },
+        "tail": { "at": [-6, -13], "type": "quadruped" },
+        "head": { "at": [5, -14], "type": "wide" }
+      },
+      "order": ["horn", "crest", "head", "crest", "tail", "legs", "body"]
+    },
+    "mammal small necked": {
+      "weight": 3,
+      "habitat": "land",
+      "joints": {
+        "body": { "at": [0, 0], "type": "mammal small necked" },
+        "neck": { "at": [0, -8], "type": "mammal small" },
+        "legs": { "at": [0, -16], "type": "mammal small" },
+        "tail": { "at": [-6, -13], "type": "quadruped" },
+        "head": { "at": [7, -21], "type": "narrow" }
+      },
+      "order": ["horn", "crest", "head", "crest", "tail", "neck", "legs", "body"]
+    },
+    "rearing small": {
+      "weight": 3,
+      "habitat": "land",
+      "joints": {
+        "body": { "at": [0, 0], "type": "rearing small" },
+        "neck": { "at": [-8, -16], "type": "rearing small" },
+        "legs": { "at": [0, -16], "type": "rearing small" },
+        "tail": { "at": [-8, -12], "type": "rearing" },
+        "head": { "at": [3, -30], "type": "narrow" },
+        "fin": { "at": [-6, -10], "type": "rearing small", "chance": 0.4, "unless": "wings" }
+      },
+      "order": ["horn", "crest", "head", "crest", "tail", "fin", "neck", "legs", "body"]
+    },
+    "biped small": {
+      "weight": 8,
+      "habitat": "land",
+      "joints": {
+        "body": { "at": [0, 0], "type": "biped small" },
+        "legs": { "at": [6, -16], "type": "biped small" },
+        "wings": { "at": [-15, -34], "type": "small", "chance": 0.55 },
+        "arms": { "at": [6, -24], "type": "biped small", "unless": "wings" },
+        "head": { "at": [-2, -28], "type": "narrow" },
+        "fin": { "at": [-10, -12], "type": "biped small", "chance": 0.4, "unless": "wings" }
+      },
+      "order": ["wings", "arms", "horn", "crest", "head", "crest", "tail", "fin", "body", "legs"]
+    },
+    "biped small necked": {
+      "weight": 4,
+      "habitat": "land",
+      "joints": {
+        "body": { "at": [0, 0], "type": "biped small necked" },
+        "neck": { "at": [-10, -24], "type": "biped small" },
+        "legs": { "at": [6, -16], "type": "biped small" },
+        "wings": { "at": [-15, -34], "type": "small", "chance": 0.55 },
+        "arms": { "at": [6, -25], "type": "biped small", "unless": "wings" },
+        "head": { "at": [-2, -36], "type": "narrow" },
+        "fin": { "at": [-10, -12], "type": "biped small", "chance": 0.4, "unless": "wings" }
+      },
+      "order": [
+        "wings",
+        "arms",
+        "horn",
+        "crest",
+        "head",
+        "crest",
+        "tail",
+        "fin",
+        "neck",
+        "body",
+        "legs"
+      ]
+    },
+    "ape small": {
+      "weight": 2,
+      "habitat": "land",
+      "joints": {
+        "body": { "at": [0, 0], "type": "ape small" },
+        "legs": { "at": [-1, -16], "type": "ape small" },
+        "tail": { "at": [-5, -12], "type": "primate", "chance": 0.45 },
+        "wings": { "at": [-14, -38], "type": "small", "chance": 0.25 },
+        "arms": { "at": [0, -24], "type": "human small" },
+        "head": { "at": [-5, -29], "type": "human" }
+      },
+      "order": ["horn", "arms", "crest", "head", "crest", "tail", "legs", "body", "wings"]
+    },
+    "human small": {
+      "weight": 2,
+      "habitat": "land",
+      "joints": {
+        "body": { "at": [0, 0], "type": "human small" },
+        "legs": { "at": [-1, -16], "type": "human small" },
+        "tail": { "at": [-5, -12], "type": "primate", "chance": 0.45 },
+        "wings": { "at": [-14, -38], "type": "small", "chance": 0.25 },
+        "arms": { "at": [0, -24], "type": "human small" },
+        "head": { "at": [-5, -29], "type": "human" }
+      },
+      "order": ["horn", "arms", "crest", "head", "crest", "tail", "legs", "body", "wings"]
+    },
+    "fish large": {
+      "weight": 5,
+      "habitat": "water",
+      "joints": {
+        "body": { "at": [0, 0], "type": "fish large" },
+        "legs": { "at": [0, -9], "type": "fish large" },
+        "tail": { "at": [-8, -13], "type": "fish" },
+        "head": { "at": [7, -12], "type": "wide" },
+        "fin": { "at": [0, -14], "type": "fish large", "chance": 0.4 }
+      },
+      "order": ["horn", "crest", "head", "crest", "tail", "fin", "legs", "body"]
+    },
+    "fish large land": {
+      "weight": 2,
+      "habitat": "land",
+      "joints": {
+        "body": { "at": [0, 0], "type": "fish large" },
+        "legs": { "at": [0, -9], "type": "fish large land" },
+        "tail": { "at": [-8, -13], "type": "fish" },
+        "head": { "at": [7, -12], "type": "wide" },
+        "fin": { "at": [0, -14], "type": "fish large", "chance": 0.4 }
+      },
+      "order": ["horn", "crest", "head", "crest", "tail", "fin", "legs", "body"]
+    },
+    "amphibian large": {
+      "weight": 5,
+      "habitat": "land",
+      "joints": {
+        "body": { "at": [0, 0], "type": "amphibian large" },
+        "legs": { "at": [0, -16], "type": "amphibian large" },
+        "tail": { "at": [-8, -13], "type": "amphibian" },
+        "head": { "at": [9, -11], "type": "wide" },
+        "fin": { "at": [-5, -13], "type": "amphibian large", "chance": 0.4 }
+      },
+      "order": ["horn", "crest", "head", "crest", "tail", "fin", "legs", "body"]
+    },
+    "reptile large": {
+      "weight": 5,
+      "habitat": "land",
+      "joints": {
+        "body": { "at": [0, 0], "type": "reptile large" },
+        "legs": { "at": [0, -16], "type": "reptile large" },
+        "tail": { "at": [-16, -16], "type": "quadruped" },
+        "wings": { "at": [-5, -48], "type": "large", "chance": 0.22 },
+        "head": { "at": [11, -19], "type": "wide" },
+        "fin": { "at": [-7, -20], "type": "reptile large", "chance": 0.4, "unless": "wings" }
+      },
+      "order": ["wings", "horn", "crest", "head", "crest", "tail", "fin", "body", "legs", "body"]
+    },
+    "reptile large necked": {
+      "weight": 3,
+      "habitat": "land",
+      "joints": {
+        "body": { "at": [0, 0], "type": "reptile large necked" },
+        "neck": { "at": [-3, -20], "type": "reptile large" },
+        "legs": { "at": [0, -16], "type": "reptile large necked" },
+        "tail": { "at": [-16, -16], "type": "quadruped" },
+        "wings": { "at": [-5, -48], "type": "large", "chance": 0.22 },
+        "head": { "at": [5, -48], "type": "narrow" },
+        "fin": { "at": [-8, -20], "type": "reptile large necked", "chance": 0.4, "unless": "wings" }
+      },
+      "order": [
+        "wings",
+        "horn",
+        "crest",
+        "head",
+        "crest",
+        "tail",
+        "fin",
+        "body",
+        "neck",
+        "legs",
+        "body",
+        "neck"
+      ]
+    },
+    "mammal large": {
+      "weight": 6,
+      "habitat": "land",
+      "joints": {
+        "body": { "at": [0, 0], "type": "mammal large" },
+        "legs": { "at": [-1, -16], "type": "mammal large" },
+        "tail": { "at": [-11, -16], "type": "quadruped" },
+        "wings": { "at": [-5, -42], "type": "large", "chance": 0.22 },
+        "head": { "at": [10, -16], "type": "wide" }
+      },
+      "order": ["wings", "horn", "crest", "head", "crest", "tail", "legs", "body"]
+    },
+    "mammal large necked": {
+      "weight": 3,
+      "habitat": "land",
+      "joints": {
+        "body": { "at": [0, 0], "type": "mammal large necked" },
+        "neck": { "at": [3, -16], "type": "mammal large" },
+        "legs": { "at": [-1, -16], "type": "mammal large" },
+        "tail": { "at": [-11, -16], "type": "quadruped" },
+        "wings": { "at": [-5, -42], "type": "large", "chance": 0.22 },
+        "head": { "at": [12, -32], "type": "narrow" }
+      },
+      "order": ["wings", "horn", "crest", "head", "crest", "tail", "neck", "legs", "body"]
+    },
+    "rearing large": {
+      "weight": 3,
+      "habitat": "land",
+      "joints": {
+        "body": { "at": [0, 0], "type": "rearing large" },
+        "neck": { "at": [-3, -20], "type": "rearing large" },
+        "legs": { "at": [0, -16], "type": "rearing large" },
+        "tail": { "at": [-16, -12], "type": "rearing" },
+        "wings": { "at": [-5, -48], "type": "large", "chance": 0.22 },
+        "head": { "at": [5, -48], "type": "narrow" },
+        "fin": { "at": [-8, -20], "type": "rearing large", "chance": 0.4, "unless": "wings" }
+      },
+      "order": [
+        "wings",
+        "horn",
+        "crest",
+        "head",
+        "crest",
+        "tail",
+        "fin",
+        "body",
+        "neck",
+        "legs",
+        "body",
+        "neck"
+      ]
+    },
+    "biped large": {
+      "weight": 8,
+      "habitat": "land",
+      "joints": {
+        "body": { "at": [0, 0], "type": "biped large" },
+        "legs": { "at": [3, -16], "type": "biped large" },
+        "wings": { "at": [-14, -48], "type": "large", "chance": 0.55 },
+        "arms": { "at": [6, -30], "type": "biped large", "unless": "wings" },
+        "head": { "at": [-2, -38], "type": "narrow" },
+        "fin": { "at": [-9, -10], "type": "biped large", "chance": 0.4, "unless": "wings" }
+      },
+      "order": [
+        "wings",
+        "arms",
+        "horn",
+        "crest",
+        "head",
+        "crest",
+        "tail",
+        "fin",
+        "body",
+        "legs",
+        "body"
+      ]
+    },
+    "gargoyle": {
+      "weight": 1,
+      "habitat": "land",
+      "joints": {
+        "body": { "at": [0, 0], "type": "gargoyle" },
+        "legs": { "at": [3, -16], "type": "biped large" },
+        "wings": { "at": [-14, -48], "type": "large" },
+        "head": { "at": [-2, -38], "type": "narrow" }
+      },
+      "order": ["wings", "horn", "crest", "head", "crest", "tail", "body", "legs"]
+    },
+    "biped large necked": {
+      "weight": 4,
+      "habitat": "land",
+      "joints": {
+        "body": { "at": [0, 0], "type": "biped large necked" },
+        "neck": { "at": [-9, -24], "type": "biped large" },
+        "legs": { "at": [3, -16], "type": "biped large" },
+        "wings": { "at": [-14, -49], "type": "large", "chance": 0.55 },
+        "arms": { "at": [5, -35], "type": "biped large", "unless": "wings" },
+        "head": { "at": [1, -53], "type": "narrow" },
+        "fin": { "at": [-9, -10], "type": "biped large", "chance": 0.4, "unless": "wings" }
+      },
+      "order": [
+        "wings",
+        "arms",
+        "horn",
+        "crest",
+        "head",
+        "crest",
+        "tail",
+        "fin",
+        "neck",
+        "legs",
+        "body"
+      ]
+    },
+    "dragon": {
+      "weight": 1,
+      "habitat": "land",
+      "joints": {
+        "body": { "at": [0, 0], "type": "dragon" },
+        "neck": { "at": [-9, -24], "type": "dragon" },
+        "legs": { "at": [3, -16], "type": "biped large" },
+        "wings": { "at": [-14, -49], "type": "large" },
+        "head": { "at": [1, -53], "type": "narrow" },
+        "fin": { "at": [-9, -10], "type": "dragon", "chance": 0.4 }
+      },
+      "order": ["wings", "horn", "crest", "head", "crest", "tail", "fin", "neck", "body", "legs"]
+    },
+    "ape large": {
+      "weight": 2,
+      "habitat": "land",
+      "joints": {
+        "body": { "at": [0, 0], "type": "ape large" },
+        "legs": { "at": [0, -16], "type": "ape large" },
+        "tail": { "at": [-5, -14], "type": "primate", "chance": 0.45 },
+        "wings": { "at": [-13, -46], "type": "large", "chance": 0.25 },
+        "arms": { "at": [0, -30], "type": "human large" },
+        "head": { "at": [-4, -37], "type": "human" }
+      },
+      "order": ["horn", "arms", "crest", "head", "crest", "tail", "legs", "body", "wings"]
+    },
+    "human large": {
+      "weight": 2,
+      "habitat": "land",
+      "joints": {
+        "body": { "at": [0, 0], "type": "human large" },
+        "legs": { "at": [0, -16], "type": "human large" },
+        "tail": { "at": [-5, -14], "type": "primate", "chance": 0.45 },
+        "wings": { "at": [-13, -46], "type": "large", "chance": 0.25 },
+        "arms": { "at": [0, -30], "type": "human large" },
+        "head": { "at": [-4, -37], "type": "human" }
+      },
+      "order": ["horn", "arms", "crest", "head", "crest", "tail", "legs", "body", "wings"]
+    },
+    "mammal small bodiless": {
+      "weight": 1,
+      "habitat": "land",
+      "joints": {
+        "legs": { "at": [0, -16], "type": "mammal small bodiless" },
+        "tail": { "at": [-6, -13], "type": "quadruped" },
+        "head": { "at": [5, -14], "type": "wide" }
+      },
+      "order": ["horn", "crest", "head", "crest", "tail", "legs"]
+    },
+    "mammal small necked bodiless": {
+      "weight": 1,
+      "habitat": "land",
+      "joints": {
+        "neck": { "at": [0, -8], "type": "mammal small" },
+        "legs": { "at": [0, -16], "type": "mammal small bodiless" },
+        "tail": { "at": [-6, -13], "type": "quadruped" },
+        "head": { "at": [7, -21], "type": "narrow" }
+      },
+      "order": ["horn", "crest", "head", "crest", "tail", "neck", "legs"]
+    },
+    "elephant": {
+      "weight": 4,
+      "habitat": "land",
+      "joints": {
+        "body": { "at": [0, 0], "type": "elephant" },
+        "legs": { "at": [0, -16], "type": "elephant" },
+        "tail": { "at": [-8, -12], "type": "elephant" },
+        "head": { "at": [7, -14], "type": "wide" }
+      },
+      "order": ["horn", "crest", "head", "crest", "tail", "legs", "body"]
+    },
+    "eel": {
+      "weight": 3,
+      "habitat": "water",
+      "joints": {
+        "body": { "at": [0, 0], "type": "eel" },
+        "legs": { "at": [0, -9], "type": "eel" },
+        "head": { "at": [8, -12], "type": "eel" }
+      },
+      "order": ["horn", "crest", "head", "crest", "legs", "body"]
+    }
+  },
+  "parts": {
+    "body": {
+      "Fish/Scaly small": {
+        "fits": ["fish small"],
+        "pieces": [{ "sx": 24, "sy": 882, "w": 10, "h": 13, "x": -4, "y": -14 }]
+      },
+      "Fish/Shell small": {
+        "fits": ["fish small"],
+        "pieces": [{ "sx": 326, "sy": 935, "w": 10, "h": 12, "x": -4, "y": -13 }]
+      },
+      "Fish/Slick small": {
+        "fits": ["fish small"],
+        "pieces": [{ "sx": 315, "sy": 935, "w": 10, "h": 12, "x": -4, "y": -13 }]
+      },
+      "Amphibian/Armor small": {
+        "fits": ["amphibian small"],
+        "pieces": [{ "sx": 85, "sy": 708, "w": 15, "h": 14, "x": -7, "y": -17 }]
+      },
+      "Amphibian/Ikustega small": {
+        "fits": ["amphibian small"],
+        "pieces": [{ "sx": 51, "sy": 826, "w": 15, "h": 13, "x": -7, "y": -16 }]
+      },
+      "Amphibian/Mottle small": {
+        "fits": ["amphibian small"],
+        "pieces": [{ "sx": 67, "sy": 826, "w": 15, "h": 13, "x": -7, "y": -16 }]
+      },
+      "Amphibian/Scaly small": {
+        "fits": ["amphibian small"],
+        "pieces": [{ "sx": 83, "sy": 826, "w": 15, "h": 13, "x": -7, "y": -16 }]
+      },
+      "Reptile/Armor small": {
+        "fits": ["reptile small"],
+        "pieces": [{ "sx": 437, "sy": 798, "w": 16, "h": 13, "x": -8, "y": -21 }]
+      },
+      "Reptile/Armor small necked": {
+        "fits": ["reptile small necked"],
+        "pieces": [{ "sx": 85, "sy": 961, "w": 16, "h": 11, "x": -8, "y": -19 }]
+      },
+      "Reptile/Nautilon small": {
+        "fits": ["reptile small", "reptile small necked"],
+        "pieces": [{ "sx": 115, "sy": 826, "w": 15, "h": 13, "x": -8, "y": -21 }]
+      },
+      "Reptile/Pronesaurus small": {
+        "fits": ["reptile small", "reptile small necked"],
+        "pieces": [{ "sx": 99, "sy": 826, "w": 15, "h": 13, "x": -8, "y": -21 }]
+      },
+      "Reptile/Slick small": {
+        "fits": ["reptile small"],
+        "pieces": [{ "sx": 352, "sy": 798, "w": 16, "h": 13, "x": -8, "y": -21 }]
+      },
+      "Reptile/Slick small necked": {
+        "fits": ["reptile small necked"],
+        "pieces": [{ "sx": 486, "sy": 948, "w": 16, "h": 11, "x": -8, "y": -19 }]
+      },
+      "Reptile/Spotted small": {
+        "fits": ["reptile small"],
+        "pieces": [{ "sx": 386, "sy": 798, "w": 16, "h": 13, "x": -8, "y": -21 }]
+      },
+      "Reptile/Spotted small necked": {
+        "fits": ["reptile small necked"],
+        "pieces": [{ "sx": 17, "sy": 961, "w": 16, "h": 11, "x": -8, "y": -19 }]
+      },
+      "Reptile/Warted small": {
+        "fits": ["reptile small"],
+        "pieces": [{ "sx": 420, "sy": 798, "w": 16, "h": 13, "x": -8, "y": -21 }]
+      },
+      "Reptile/Warted small necked": {
+        "fits": ["reptile small necked"],
+        "pieces": [{ "sx": 51, "sy": 961, "w": 16, "h": 11, "x": -8, "y": -19 }]
+      },
+      "Mammal/Cat small": {
+        "fits": ["mammal small", "mammal small necked"],
+        "pieces": [{ "sx": 457, "sy": 1040, "w": 16, "h": 8, "x": -8, "y": -16 }]
+      },
+      "Mammal/Horse small": {
+        "fits": ["mammal small", "mammal small necked"],
+        "pieces": [{ "sx": 0, "sy": 1030, "w": 16, "h": 9, "x": -8, "y": -17 }]
+      },
+      "Mammal/Ramothecus small": {
+        "fits": ["mammal small", "mammal small necked"],
+        "pieces": [{ "sx": 400, "sy": 997, "w": 15, "h": 10, "x": -7, "y": -18 }]
+      },
+      "Mammal/Rhinoceros small": {
+        "fits": ["mammal small", "mammal small necked"],
+        "pieces": [{ "sx": 474, "sy": 1040, "w": 16, "h": 8, "x": -8, "y": -16 }]
+      },
+      "Reptile (two legs)/Armor small": {
+        "fits": ["biped small", "biped small necked"],
+        "pieces": [{ "sx": 410, "sy": 432, "w": 13, "h": 16, "x": -6, "y": -32 }]
+      },
+      "Reptile (two legs)/Slick small": {
+        "fits": ["biped small", "biped small necked"],
+        "pieces": [{ "sx": 382, "sy": 432, "w": 13, "h": 16, "x": -6, "y": -32 }]
+      },
+      "Reptile (two legs)/Spotted small": {
+        "fits": ["biped small", "biped small necked"],
+        "pieces": [{ "sx": 396, "sy": 432, "w": 13, "h": 16, "x": -6, "y": -32 }]
+      },
+      "Reptile (two legs)/Warted small": {
+        "fits": ["biped small", "biped small necked"],
+        "pieces": [{ "sx": 489, "sy": 449, "w": 12, "h": 16, "x": -6, "y": -32 }]
+      },
+      "Bird/Armor small": {
+        "fits": ["biped small", "biped small necked"],
+        "pieces": [{ "sx": 39, "sy": 466, "w": 12, "h": 16, "x": -6, "y": -32 }]
+      },
+      "Bird/Feather small": {
+        "fits": ["biped small", "biped small necked"],
+        "pieces": [{ "sx": 52, "sy": 466, "w": 12, "h": 16, "x": -6, "y": -32 }]
+      },
+      "Bird/Slick small": {
+        "fits": ["biped small", "biped small necked"],
+        "pieces": [{ "sx": 0, "sy": 466, "w": 12, "h": 16, "x": -6, "y": -32 }]
+      },
+      "Bird/Spotted small": {
+        "fits": ["biped small", "biped small necked"],
+        "pieces": [{ "sx": 13, "sy": 466, "w": 12, "h": 16, "x": -6, "y": -32 }]
+      },
+      "Bird/Warted small": {
+        "fits": ["biped small", "biped small necked"],
+        "pieces": [{ "sx": 26, "sy": 466, "w": 12, "h": 16, "x": -6, "y": -32 }]
+      },
+      "Reptile/Armor (rearing up) small": {
+        "fits": ["rearing small"],
+        "pieces": [{ "sx": 150, "sy": 973, "w": 14, "h": 11, "x": -8, "y": -19 }]
+      },
+      "Reptile/Slick (rearing up) small": {
+        "fits": ["rearing small"],
+        "pieces": [{ "sx": 105, "sy": 973, "w": 14, "h": 11, "x": -8, "y": -19 }]
+      },
+      "Reptile/Spotted (rearing up) small": {
+        "fits": ["rearing small"],
+        "pieces": [{ "sx": 120, "sy": 973, "w": 14, "h": 11, "x": -8, "y": -19 }]
+      },
+      "Reptile/Warted (rearing up) small": {
+        "fits": ["rearing small"],
+        "pieces": [{ "sx": 135, "sy": 973, "w": 14, "h": 11, "x": -8, "y": -19 }]
+      },
+      "Primate/Human 1 small": {
+        "fits": ["ape small"],
+        "pieces": [{ "sx": 311, "sy": 631, "w": 11, "h": 15, "x": -8, "y": -24 }]
+      },
+      "Primate/Human 2 small": {
+        "fits": ["human small"],
+        "pieces": [{ "sx": 81, "sy": 783, "w": 7, "h": 14, "x": -3, "y": -24 }]
+      },
+      "Primate/Human 3 small": {
+        "fits": ["human small"],
+        "pieces": [{ "sx": 422, "sy": 517, "w": 8, "h": 16, "x": -3, "y": -24 }]
+      },
+      "Fish/Scaly large": {
+        "fits": ["fish large"],
+        "pieces": [{ "sx": 147, "sy": 678, "w": 16, "h": 14, "x": -8, "y": -17 }]
+      },
+      "Fish/Shell large": {
+        "fits": ["fish large"],
+        "pieces": [{ "sx": 164, "sy": 678, "w": 16, "h": 14, "x": -8, "y": -17 }]
+      },
+      "Fish/Slick large": {
+        "fits": ["fish large"],
+        "pieces": [{ "sx": 130, "sy": 678, "w": 16, "h": 14, "x": -8, "y": -17 }]
+      },
+      "Amphibian/Armor large": {
+        "fits": ["amphibian large"],
+        "pieces": [{ "sx": 473, "sy": 551, "w": 23, "h": 15, "x": -12, "y": -18 }]
+      },
+      "Amphibian/Ikustega large": {
+        "fits": ["amphibian large"],
+        "pieces": [{ "sx": 253, "sy": 663, "w": 23, "h": 14, "x": -12, "y": -17 }]
+      },
+      "Amphibian/Mottle large": {
+        "fits": ["amphibian large"],
+        "pieces": [{ "sx": 277, "sy": 663, "w": 23, "h": 14, "x": -12, "y": -17 }]
+      },
+      "Amphibian/Scaly large": {
+        "fits": ["amphibian large"],
+        "pieces": [{ "sx": 301, "sy": 663, "w": 23, "h": 14, "x": -12, "y": -17 }]
+      },
+      "Reptile/Armor large": {
+        "fits": ["reptile large"],
+        "pieces": [
+          { "sx": 166, "sy": 868, "w": 12, "h": 13, "x": 0, "y": -29 },
+          { "sx": 454, "sy": 798, "w": 16, "h": 13, "x": -16, "y": -29, "back": true }
+        ]
+      },
+      "Reptile/Armor large necked": {
+        "fits": ["reptile large necked"],
+        "pieces": [
+          { "sx": 90, "sy": 973, "w": 14, "h": 11, "x": 0, "y": -27 },
+          { "sx": 102, "sy": 961, "w": 16, "h": 11, "x": -16, "y": -27, "back": true }
+        ]
+      },
+      "Reptile/Nautilon large": {
+        "fits": ["reptile large", "reptile large necked"],
+        "pieces": [
+          { "sx": 75, "sy": 854, "w": 13, "h": 13, "x": 0, "y": -29 },
+          { "sx": 232, "sy": 678, "w": 16, "h": 14, "x": -16, "y": -30, "back": true }
+        ]
+      },
+      "Reptile/Pronesaurus large": {
+        "fits": ["reptile large", "reptile large necked"],
+        "pieces": [
+          { "sx": 210, "sy": 738, "w": 13, "h": 14, "x": 0, "y": -30 },
+          { "sx": 215, "sy": 678, "w": 16, "h": 14, "x": -16, "y": -30, "back": true }
+        ]
+      },
+      "Reptile/Slick large": {
+        "fits": ["reptile large"],
+        "pieces": [
+          { "sx": 140, "sy": 868, "w": 12, "h": 13, "x": 0, "y": -29 },
+          { "sx": 369, "sy": 798, "w": 16, "h": 13, "x": -16, "y": -29, "back": true }
+        ]
+      },
+      "Reptile/Slick large necked": {
+        "fits": ["reptile large necked"],
+        "pieces": [
+          { "sx": 45, "sy": 973, "w": 14, "h": 11, "x": 0, "y": -27 },
+          { "sx": 0, "sy": 961, "w": 16, "h": 11, "x": -16, "y": -27, "back": true }
+        ]
+      },
+      "Reptile/Spotted large": {
+        "fits": ["reptile large"],
+        "pieces": [
+          { "sx": 153, "sy": 868, "w": 12, "h": 13, "x": 0, "y": -29 },
+          { "sx": 403, "sy": 798, "w": 16, "h": 13, "x": -16, "y": -29, "back": true }
+        ]
+      },
+      "Reptile/Spotted large necked": {
+        "fits": ["reptile large necked"],
+        "pieces": [
+          { "sx": 60, "sy": 973, "w": 14, "h": 11, "x": 0, "y": -27 },
+          { "sx": 34, "sy": 961, "w": 16, "h": 11, "x": -16, "y": -27, "back": true }
+        ]
+      },
+      "Reptile/Warted large": {
+        "fits": ["reptile large"],
+        "pieces": [
+          { "sx": 434, "sy": 753, "w": 12, "h": 14, "x": 0, "y": -30 },
+          { "sx": 198, "sy": 678, "w": 16, "h": 14, "x": -16, "y": -30, "back": true }
+        ]
+      },
+      "Reptile/Warted large necked": {
+        "fits": ["reptile large necked"],
+        "pieces": [
+          { "sx": 75, "sy": 973, "w": 14, "h": 11, "x": 0, "y": -27 },
+          { "sx": 68, "sy": 961, "w": 16, "h": 11, "x": -16, "y": -27, "back": true }
+        ]
+      },
+      "Mammal/Cat large": {
+        "fits": ["mammal large", "mammal large necked"],
+        "pieces": [{ "sx": 423, "sy": 1059, "w": 26, "h": 6, "x": -13, "y": -21 }]
+      },
+      "Mammal/Horse large": {
+        "fits": ["mammal large", "mammal large necked"],
+        "pieces": [{ "sx": 302, "sy": 1040, "w": 26, "h": 8, "x": -13, "y": -23 }]
+      },
+      "Mammal/Rabbit large": {
+        "fits": ["mammal large", "mammal large necked"],
+        "pieces": [{ "sx": 383, "sy": 1040, "w": 25, "h": 8, "x": -12, "y": -23 }]
+      },
+      "Mammal/Ramothecus large": {
+        "fits": ["mammal large", "mammal large necked"],
+        "pieces": [{ "sx": 365, "sy": 1019, "w": 25, "h": 9, "x": -12, "y": -24 }]
+      },
+      "Mammal/Rhinoceros large": {
+        "fits": ["mammal large", "mammal large necked"],
+        "pieces": [{ "sx": 29, "sy": 1059, "w": 26, "h": 7, "x": -13, "y": -22 }]
+      },
+      "Reptile (two legs)/Armor large": {
+        "fits": ["biped large"],
+        "pieces": [
+          { "sx": 129, "sy": 1019, "w": 9, "h": 10, "x": -6, "y": -42 },
+          { "sx": 323, "sy": 279, "w": 16, "h": 16, "x": -8, "y": -32, "back": true }
+        ]
+      },
+      "Reptile (two legs)/Armor large necked": {
+        "fits": ["biped large necked"],
+        "pieces": [{ "sx": 323, "sy": 279, "w": 16, "h": 16, "x": -8, "y": -32 }]
+      },
+      "Reptile (two legs)/Slick large": {
+        "fits": ["biped large"],
+        "pieces": [
+          { "sx": 99, "sy": 1019, "w": 9, "h": 10, "x": -6, "y": -42 },
+          { "sx": 221, "sy": 279, "w": 16, "h": 16, "x": -8, "y": -32, "back": true }
+        ]
+      },
+      "Reptile (two legs)/Slick large necked": {
+        "fits": ["biped large necked"],
+        "pieces": [{ "sx": 221, "sy": 279, "w": 16, "h": 16, "x": -8, "y": -32 }]
+      },
+      "Reptile (two legs)/Spotted large": {
+        "fits": ["biped large"],
+        "pieces": [
+          { "sx": 109, "sy": 1019, "w": 9, "h": 10, "x": -6, "y": -42 },
+          { "sx": 255, "sy": 279, "w": 16, "h": 16, "x": -8, "y": -32, "back": true }
+        ]
+      },
+      "Reptile (two legs)/Spotted large necked": {
+        "fits": ["biped large necked"],
+        "pieces": [{ "sx": 255, "sy": 279, "w": 16, "h": 16, "x": -8, "y": -32 }]
+      },
+      "Reptile (two legs)/Warted large": {
+        "fits": ["biped large"],
+        "pieces": [
+          { "sx": 119, "sy": 1019, "w": 9, "h": 10, "x": -6, "y": -42 },
+          { "sx": 289, "sy": 279, "w": 16, "h": 16, "x": -8, "y": -32, "back": true }
+        ]
+      },
+      "Reptile (two legs)/Warted large necked": {
+        "fits": ["biped large necked"],
+        "pieces": [{ "sx": 289, "sy": 279, "w": 16, "h": 16, "x": -8, "y": -32 }]
+      },
+      "Bird/Armor large": {
+        "fits": ["biped large"],
+        "pieces": [{ "sx": 387, "sy": 67, "w": 15, "h": 25, "x": -9, "y": -41 }]
+      },
+      "Bird/Armor large necked": {
+        "fits": ["biped large necked"],
+        "pieces": [{ "sx": 48, "sy": 381, "w": 15, "h": 16, "x": -9, "y": -32 }]
+      },
+      "Bird/Feather large": {
+        "fits": ["biped large"],
+        "pieces": [{ "sx": 403, "sy": 67, "w": 15, "h": 25, "x": -9, "y": -41 }]
+      },
+      "Bird/Feather large necked": {
+        "fits": ["biped large necked"],
+        "pieces": [{ "sx": 64, "sy": 381, "w": 15, "h": 16, "x": -9, "y": -32 }]
+      },
+      "Bird/Slick large": {
+        "fits": ["biped large", "gargoyle"],
+        "pieces": [{ "sx": 355, "sy": 67, "w": 15, "h": 25, "x": -9, "y": -41 }]
+      },
+      "Bird/Slick large necked": {
+        "fits": ["biped large necked"],
+        "pieces": [{ "sx": 16, "sy": 381, "w": 15, "h": 16, "x": -9, "y": -32 }]
+      },
+      "Bird/Spotted large": {
+        "fits": ["biped large"],
+        "pieces": [{ "sx": 419, "sy": 67, "w": 14, "h": 25, "x": -8, "y": -41 }]
+      },
+      "Bird/Spotted large necked": {
+        "fits": ["biped large necked"],
+        "pieces": [{ "sx": 463, "sy": 398, "w": 14, "h": 16, "x": -8, "y": -32 }]
+      },
+      "Bird/Warted large": {
+        "fits": ["biped large"],
+        "pieces": [{ "sx": 371, "sy": 67, "w": 15, "h": 25, "x": -9, "y": -41 }]
+      },
+      "Bird/Warted large necked": {
+        "fits": ["biped large necked"],
+        "pieces": [{ "sx": 32, "sy": 381, "w": 15, "h": 16, "x": -9, "y": -32 }]
+      },
+      "Reptile/Armor (rearing up) large": {
+        "fits": ["rearing large"],
+        "pieces": [
+          { "sx": 243, "sy": 935, "w": 11, "h": 12, "x": 0, "y": -28 },
+          { "sx": 291, "sy": 896, "w": 16, "h": 12, "x": -16, "y": -28, "back": true }
+        ]
+      },
+      "Reptile/Slick (rearing up) large": {
+        "fits": ["rearing large"],
+        "pieces": [
+          { "sx": 207, "sy": 935, "w": 11, "h": 12, "x": 0, "y": -28 },
+          { "sx": 223, "sy": 896, "w": 16, "h": 12, "x": -16, "y": -28, "back": true }
+        ]
+      },
+      "Reptile/Spotted (rearing up) large": {
+        "fits": ["rearing large"],
+        "pieces": [
+          { "sx": 219, "sy": 935, "w": 11, "h": 12, "x": 0, "y": -28 },
+          { "sx": 257, "sy": 896, "w": 16, "h": 12, "x": -16, "y": -28, "back": true }
+        ]
+      },
+      "Reptile/Warted (rearing up) large": {
+        "fits": ["rearing large"],
+        "pieces": [
+          { "sx": 231, "sy": 935, "w": 11, "h": 12, "x": 0, "y": -28 },
+          { "sx": 274, "sy": 896, "w": 16, "h": 12, "x": -16, "y": -28, "back": true }
+        ]
+      },
+      "Primate/Human 1 large": {
+        "fits": ["ape large"],
+        "pieces": [{ "sx": 438, "sy": 432, "w": 13, "h": 16, "x": -9, "y": -32 }]
+      },
+      "Primate/Human 2 large": {
+        "fits": ["human large"],
+        "pieces": [{ "sx": 376, "sy": 500, "w": 10, "h": 16, "x": -3, "y": -32 }]
+      },
+      "Primate/Human 3 large": {
+        "fits": ["human large"],
+        "pieces": [{ "sx": 257, "sy": 517, "w": 9, "h": 16, "x": -3, "y": -32 }]
+      },
+      "Fish/Eel": {
+        "fits": ["eel"],
+        "pieces": [
+          { "sx": 366, "sy": 567, "w": 16, "h": 15, "x": -24, "y": -17 },
+          { "sx": 349, "sy": 567, "w": 16, "h": 15, "x": -8, "y": -17 }
+        ]
+      },
+      "Reptile/Elephant": {
+        "fits": ["elephant"],
+        "pieces": [{ "sx": 383, "sy": 567, "w": 16, "h": 15, "x": -8, "y": -23 }]
+      },
+      "Bird/Dragon": {
+        "fits": ["dragon"],
+        "pieces": [{ "sx": 144, "sy": 381, "w": 15, "h": 16, "x": -9, "y": -32 }]
+      }
+    },
+    "neck": {
+      "Reptile/Armor (rearing up) small": {
+        "fits": ["rearing small"],
+        "pieces": [{ "sx": 210, "sy": 415, "w": 14, "h": 16, "x": 1, "y": -16 }]
+      },
+      "Reptile/Slick (rearing up) small": {
+        "fits": ["rearing small"],
+        "pieces": [{ "sx": 120, "sy": 415, "w": 14, "h": 16, "x": 1, "y": -16 }]
+      },
+      "Reptile/Spotted (rearing up) small": {
+        "fits": ["rearing small"],
+        "pieces": [{ "sx": 150, "sy": 415, "w": 14, "h": 16, "x": 1, "y": -16 }]
+      },
+      "Reptile/Warted (rearing up) small": {
+        "fits": ["rearing small"],
+        "pieces": [{ "sx": 180, "sy": 415, "w": 14, "h": 16, "x": 1, "y": -16 }]
+      },
+      "Reptile/Armor small": {
+        "fits": ["reptile small"],
+        "pieces": [{ "sx": 217, "sy": 517, "w": 9, "h": 16, "x": 7, "y": -16 }]
+      },
+      "Reptile/Nautilon small": {
+        "fits": ["reptile small"],
+        "pieces": [{ "sx": 243, "sy": 647, "w": 8, "h": 15, "x": 7, "y": -16 }]
+      },
+      "Reptile/Slick small": {
+        "fits": ["reptile small"],
+        "pieces": [{ "sx": 187, "sy": 517, "w": 9, "h": 16, "x": 7, "y": -16 }]
+      },
+      "Reptile/Spotted small": {
+        "fits": ["reptile small"],
+        "pieces": [{ "sx": 197, "sy": 517, "w": 9, "h": 16, "x": 7, "y": -16 }]
+      },
+      "Reptile/Warted small": {
+        "fits": ["reptile small"],
+        "pieces": [{ "sx": 207, "sy": 517, "w": 9, "h": 16, "x": 7, "y": -16 }]
+      },
+      "Mammal/Cat small": {
+        "fits": ["mammal small"],
+        "pieces": [{ "sx": 311, "sy": 768, "w": 9, "h": 14, "x": 3, "y": -14 }]
+      },
+      "Mammal/Horse small": {
+        "fits": ["mammal small"],
+        "pieces": [{ "sx": 411, "sy": 768, "w": 8, "h": 14, "x": 4, "y": -14 }]
+      },
+      "Mammal/Rabbit small": {
+        "fits": ["mammal small"],
+        "pieces": [{ "sx": 321, "sy": 768, "w": 9, "h": 14, "x": 3, "y": -14 }]
+      },
+      "Mammal/Rhinoceros small": {
+        "fits": ["mammal small"],
+        "pieces": [{ "sx": 331, "sy": 768, "w": 9, "h": 14, "x": 3, "y": -14 }]
+      },
+      "Reptile (two legs)/Armor small": {
+        "fits": ["biped small"],
+        "pieces": [{ "sx": 288, "sy": 500, "w": 10, "h": 16, "x": 4, "y": -16 }]
+      },
+      "Reptile (two legs)/Slick small": {
+        "fits": ["biped small"],
+        "pieces": [{ "sx": 255, "sy": 500, "w": 10, "h": 16, "x": 4, "y": -16 }]
+      },
+      "Reptile (two legs)/Spotted small": {
+        "fits": ["biped small"],
+        "pieces": [{ "sx": 266, "sy": 500, "w": 10, "h": 16, "x": 4, "y": -16 }]
+      },
+      "Reptile (two legs)/Warted small": {
+        "fits": ["biped small"],
+        "pieces": [{ "sx": 277, "sy": 500, "w": 10, "h": 16, "x": 4, "y": -16 }]
+      },
+      "Bird/Armor small": {
+        "fits": ["biped small"],
+        "pieces": [{ "sx": 321, "sy": 500, "w": 10, "h": 16, "x": 4, "y": -16 }]
+      },
+      "Bird/Feather small": {
+        "fits": ["biped small"],
+        "pieces": [{ "sx": 332, "sy": 500, "w": 10, "h": 16, "x": 4, "y": -16 }]
+      },
+      "Bird/Spotted small": {
+        "fits": ["biped small"],
+        "pieces": [{ "sx": 299, "sy": 500, "w": 10, "h": 16, "x": 4, "y": -16 }]
+      },
+      "Bird/Warted small": {
+        "fits": ["biped small"],
+        "pieces": [{ "sx": 310, "sy": 500, "w": 10, "h": 16, "x": 4, "y": -16 }]
+      },
+      "Reptile/Armor (rearing up) large": {
+        "fits": ["rearing large"],
+        "pieces": [
+          { "sx": 148, "sy": 647, "w": 10, "h": 15, "x": 3, "y": -31 },
+          { "sx": 225, "sy": 415, "w": 14, "h": 16, "x": 0, "y": -16, "back": true }
+        ]
+      },
+      "Reptile/Slick (rearing up) large": {
+        "fits": ["rearing large"],
+        "pieces": [
+          { "sx": 115, "sy": 647, "w": 10, "h": 15, "x": 3, "y": -31 },
+          { "sx": 135, "sy": 415, "w": 14, "h": 16, "x": 0, "y": -16, "back": true }
+        ]
+      },
+      "Reptile/Spotted (rearing up) large": {
+        "fits": ["rearing large"],
+        "pieces": [
+          { "sx": 126, "sy": 647, "w": 10, "h": 15, "x": 3, "y": -31 },
+          { "sx": 165, "sy": 415, "w": 14, "h": 16, "x": 0, "y": -16, "back": true }
+        ]
+      },
+      "Reptile/Warted (rearing up) large": {
+        "fits": ["rearing large"],
+        "pieces": [
+          { "sx": 137, "sy": 647, "w": 10, "h": 15, "x": 3, "y": -31 },
+          { "sx": 195, "sy": 415, "w": 14, "h": 16, "x": 0, "y": -16, "back": true }
+        ]
+      },
+      "Reptile/Armor large": {
+        "fits": ["reptile large"],
+        "pieces": [
+          { "sx": 93, "sy": 647, "w": 10, "h": 15, "x": 3, "y": -31 },
+          { "sx": 326, "sy": 432, "w": 13, "h": 16, "x": 3, "y": -16, "back": true }
+        ]
+      },
+      "Reptile/Nautilon large": {
+        "fits": ["reptile large"],
+        "pieces": [
+          { "sx": 104, "sy": 647, "w": 10, "h": 15, "x": 3, "y": -31 },
+          { "sx": 354, "sy": 432, "w": 13, "h": 16, "x": 3, "y": -16, "back": true }
+        ]
+      },
+      "Reptile/Slick large": {
+        "fits": ["reptile large"],
+        "pieces": [
+          { "sx": 60, "sy": 647, "w": 10, "h": 15, "x": 3, "y": -31 },
+          { "sx": 284, "sy": 432, "w": 13, "h": 16, "x": 3, "y": -16, "back": true }
+        ]
+      },
+      "Reptile/Spotted large": {
+        "fits": ["reptile large"],
+        "pieces": [
+          { "sx": 71, "sy": 647, "w": 10, "h": 15, "x": 3, "y": -31 },
+          { "sx": 298, "sy": 432, "w": 13, "h": 16, "x": 3, "y": -16, "back": true }
+        ]
+      },
+      "Reptile/Warted large": {
+        "fits": ["reptile large"],
+        "pieces": [
+          { "sx": 82, "sy": 647, "w": 10, "h": 15, "x": 3, "y": -31 },
+          { "sx": 312, "sy": 432, "w": 13, "h": 16, "x": 3, "y": -16, "back": true }
+        ]
+      },
+      "Mammal/Cat large": {
+        "fits": ["mammal large"],
+        "pieces": [{ "sx": 78, "sy": 466, "w": 12, "h": 16, "x": 3, "y": -16 }]
+      },
+      "Mammal/Horse large": {
+        "fits": ["mammal large"],
+        "pieces": [{ "sx": 269, "sy": 483, "w": 11, "h": 16, "x": 4, "y": -16 }]
+      },
+      "Mammal/Rabbit large": {
+        "fits": ["mammal large"],
+        "pieces": [{ "sx": 91, "sy": 466, "w": 12, "h": 16, "x": 3, "y": -16 }]
+      },
+      "Mammal/Rhinoceros large": {
+        "fits": ["mammal large"],
+        "pieces": [{ "sx": 130, "sy": 466, "w": 12, "h": 16, "x": 3, "y": -16 }]
+      },
+      "Reptile (two legs)/Armor large": {
+        "fits": ["biped large"],
+        "pieces": [{ "sx": 267, "sy": 0, "w": 14, "h": 32, "x": 2, "y": -32 }]
+      },
+      "Reptile (two legs)/Slick large": {
+        "fits": ["biped large"],
+        "pieces": [{ "sx": 222, "sy": 0, "w": 14, "h": 32, "x": 2, "y": -32 }]
+      },
+      "Reptile (two legs)/Spotted large": {
+        "fits": ["biped large"],
+        "pieces": [{ "sx": 237, "sy": 0, "w": 14, "h": 32, "x": 2, "y": -32 }]
+      },
+      "Reptile (two legs)/Warted large": {
+        "fits": ["biped large"],
+        "pieces": [{ "sx": 252, "sy": 0, "w": 14, "h": 32, "x": 2, "y": -32 }]
+      },
+      "Bird/Armor large": {
+        "fits": ["biped large"],
+        "pieces": [{ "sx": 338, "sy": 0, "w": 12, "h": 32, "x": 2, "y": -32 }]
+      },
+      "Bird/Feather large": {
+        "fits": ["biped large"],
+        "pieces": [{ "sx": 324, "sy": 0, "w": 13, "h": 32, "x": 2, "y": -32 }]
+      },
+      "Bird/Slick large": {
+        "fits": ["biped large"],
+        "pieces": [{ "sx": 282, "sy": 0, "w": 13, "h": 32, "x": 2, "y": -32 }]
+      },
+      "Bird/Spotted large": {
+        "fits": ["biped large"],
+        "pieces": [{ "sx": 296, "sy": 0, "w": 13, "h": 32, "x": 2, "y": -32 }]
+      },
+      "Bird/Warted large": {
+        "fits": ["biped large"],
+        "pieces": [{ "sx": 310, "sy": 0, "w": 13, "h": 32, "x": 2, "y": -32 }]
+      },
+      "Bird/Dragon": {
+        "fits": ["dragon"],
+        "pieces": [{ "sx": 174, "sy": 0, "w": 15, "h": 32, "x": 0, "y": -32 }]
+      }
+    },
+    "legs": {
+      "Fish/Coelafish small": {
+        "fits": ["fish small"],
+        "pieces": [
+          { "sx": 374, "sy": 882, "w": 6, "h": 13, "x": -6, "y": 1 },
+          { "sx": 342, "sy": 882, "w": 7, "h": 13, "x": 2, "y": 3 }
+        ]
+      },
+      "Fish/Tackle small": {
+        "fits": ["fish small"],
+        "pieces": [
+          { "sx": 180, "sy": 1067, "w": 6, "h": 6, "x": -6, "y": 4 },
+          { "sx": 361, "sy": 1059, "w": 7, "h": 7, "x": 3, "y": 2 }
+        ]
+      },
+      "Fish/Final Ocean 1 small": {
+        "fits": ["fish small"],
+        "pieces": [
+          { "sx": 32, "sy": 1074, "w": 1, "h": 3, "x": -1, "y": 10 },
+          { "sx": 59, "sy": 948, "w": 8, "h": 12, "x": 0, "y": 3 }
+        ]
+      },
+      "Fish/Final Ocean 2 small": {
+        "fits": ["fish small"],
+        "pieces": [{ "sx": 128, "sy": 1067, "w": 8, "h": 6, "x": 0, "y": 3 }]
+      },
+      "Fish/Final Ocean 3 small": {
+        "fits": ["fish small"],
+        "pieces": [{ "sx": 0, "sy": 948, "w": 9, "h": 12, "x": 3, "y": 3 }]
+      },
+      "Fish/Original small water": {
+        "fits": ["fish small"],
+        "pieces": [
+          { "sx": 397, "sy": 1067, "w": 6, "h": 5, "x": -6, "y": 3 },
+          { "sx": 316, "sy": 1059, "w": 8, "h": 7, "x": 0, "y": 3 }
+        ]
+      },
+      "Fish/Original small land": {
+        "fits": ["fish small land"],
+        "pieces": [
+          { "sx": 265, "sy": 1019, "w": 6, "h": 10, "x": -6, "y": 1 },
+          { "sx": 169, "sy": 1019, "w": 8, "h": 10, "x": 0, "y": 1 }
+        ]
+      },
+      "Amphibian/Armor small": {
+        "fits": ["amphibian small"],
+        "pieces": [
+          { "sx": 0, "sy": 985, "w": 11, "h": 11, "x": -11, "y": 5 },
+          { "sx": 104, "sy": 1008, "w": 13, "h": 10, "x": 0, "y": 6 }
+        ]
+      },
+      "Amphibian/Ikustega small": {
+        "fits": ["amphibian small"],
+        "pieces": [
+          { "sx": 374, "sy": 868, "w": 11, "h": 13, "x": -11, "y": 3 },
+          { "sx": 183, "sy": 935, "w": 11, "h": 12, "x": 0, "y": 4 }
+        ]
+      },
+      "Amphibian/Mottle small": {
+        "fits": ["amphibian small"],
+        "pieces": [
+          { "sx": 437, "sy": 1008, "w": 11, "h": 10, "x": -11, "y": 6 },
+          { "sx": 425, "sy": 1008, "w": 11, "h": 10, "x": 0, "y": 6 }
+        ]
+      },
+      "Amphibian/Scaly small": {
+        "fits": ["amphibian small"],
+        "pieces": [
+          { "sx": 386, "sy": 868, "w": 11, "h": 13, "x": -11, "y": 3 },
+          { "sx": 195, "sy": 935, "w": 11, "h": 12, "x": 0, "y": 4 }
+        ]
+      },
+      "Reptile/Armor small": {
+        "fits": ["reptile small", "reptile small necked", "mammal small"],
+        "pieces": [
+          { "sx": 11, "sy": 1019, "w": 10, "h": 10, "x": -10, "y": 6 },
+          { "sx": 0, "sy": 1019, "w": 10, "h": 10, "x": 0, "y": 6 }
+        ]
+      },
+      "Reptile/Nautilon small": {
+        "fits": ["reptile small", "reptile small necked", "mammal small", "mammal small bodiless"],
+        "pieces": [
+          { "sx": 244, "sy": 500, "w": 10, "h": 16, "x": -10, "y": 0 },
+          { "sx": 233, "sy": 500, "w": 10, "h": 16, "x": 0, "y": 0 }
+        ]
+      },
+      "Reptile/Pronesaurus small": {
+        "fits": ["reptile small", "reptile small necked", "mammal small", "mammal small bodiless"],
+        "pieces": [
+          { "sx": 222, "sy": 500, "w": 10, "h": 16, "x": -10, "y": 0 },
+          { "sx": 211, "sy": 500, "w": 10, "h": 16, "x": 0, "y": 0 }
+        ]
+      },
+      "Reptile/Slick small": {
+        "fits": ["reptile small"],
+        "pieces": [
+          { "sx": 221, "sy": 483, "w": 11, "h": 16, "x": -11, "y": 0 },
+          { "sx": 156, "sy": 500, "w": 10, "h": 16, "x": 0, "y": 0 }
+        ]
+      },
+      "Reptile/Slick small necked": {
+        "fits": ["reptile small necked"],
+        "pieces": [
+          { "sx": 178, "sy": 500, "w": 10, "h": 16, "x": -10, "y": 0 },
+          { "sx": 167, "sy": 500, "w": 10, "h": 16, "x": 0, "y": 0 }
+        ]
+      },
+      "Reptile/Spotted small": {
+        "fits": ["reptile small", "reptile small necked"],
+        "pieces": [
+          { "sx": 200, "sy": 500, "w": 10, "h": 16, "x": -10, "y": 0 },
+          { "sx": 189, "sy": 500, "w": 10, "h": 16, "x": 0, "y": 0 }
+        ]
+      },
+      "Reptile/Warted small": {
+        "fits": ["reptile small", "reptile small necked", "mammal small"],
+        "pieces": [
+          { "sx": 71, "sy": 985, "w": 10, "h": 11, "x": -10, "y": 5 },
+          { "sx": 60, "sy": 985, "w": 10, "h": 11, "x": 0, "y": 5 }
+        ]
+      },
+      "Mammal/Cat small": {
+        "fits": ["reptile small", "reptile small necked", "mammal small"],
+        "pieces": [
+          { "sx": 491, "sy": 935, "w": 9, "h": 12, "x": -9, "y": 4 },
+          { "sx": 40, "sy": 935, "w": 12, "h": 12, "x": 0, "y": 4 }
+        ]
+      },
+      "Mammal/Horse small": {
+        "fits": ["reptile small", "reptile small necked", "mammal small", "mammal small bodiless"],
+        "pieces": [
+          { "sx": 227, "sy": 517, "w": 9, "h": 16, "x": -9, "y": 0 },
+          { "sx": 354, "sy": 500, "w": 10, "h": 16, "x": 0, "y": 0 }
+        ]
+      },
+      "Mammal/Rabbit small": {
+        "fits": ["reptile small", "reptile small necked", "mammal small", "mammal small bodiless"],
+        "pieces": [
+          { "sx": 343, "sy": 500, "w": 10, "h": 16, "x": -10, "y": 0 },
+          { "sx": 233, "sy": 483, "w": 11, "h": 16, "x": 0, "y": 0 }
+        ]
+      },
+      "Mammal/Ramothecus small": {
+        "fits": ["reptile small", "reptile small necked", "mammal small"],
+        "pieces": [
+          { "sx": 112, "sy": 882, "w": 9, "h": 13, "x": -9, "y": 3 },
+          { "sx": 35, "sy": 882, "w": 10, "h": 13, "x": 0, "y": 3 }
+        ]
+      },
+      "Mammal/Rhinoceros small": {
+        "fits": ["reptile small", "reptile small necked", "mammal small", "mammal small bodiless"],
+        "pieces": [
+          { "sx": 247, "sy": 517, "w": 9, "h": 16, "x": -9, "y": 0 },
+          { "sx": 237, "sy": 517, "w": 9, "h": 16, "x": 0, "y": 0 }
+        ]
+      },
+      "Reptile/Armor (rearing up) small": {
+        "fits": ["rearing small"],
+        "pieces": [
+          { "sx": 431, "sy": 500, "w": 10, "h": 16, "x": -10, "y": 0 },
+          { "sx": 330, "sy": 534, "w": 7, "h": 16, "x": 0, "y": 0 }
+        ]
+      },
+      "Reptile/Slick (rearing up) small": {
+        "fits": ["rearing small"],
+        "pieces": [
+          { "sx": 398, "sy": 500, "w": 10, "h": 16, "x": -10, "y": 0 },
+          { "sx": 306, "sy": 534, "w": 7, "h": 16, "x": 0, "y": 0 }
+        ]
+      },
+      "Reptile/Spotted (rearing up) small": {
+        "fits": ["rearing small"],
+        "pieces": [
+          { "sx": 409, "sy": 500, "w": 10, "h": 16, "x": -10, "y": 0 },
+          { "sx": 314, "sy": 534, "w": 7, "h": 16, "x": 0, "y": 0 }
+        ]
+      },
+      "Reptile/Warted (rearing up) small": {
+        "fits": ["rearing small"],
+        "pieces": [
+          { "sx": 420, "sy": 500, "w": 10, "h": 16, "x": -10, "y": 0 },
+          { "sx": 322, "sy": 534, "w": 7, "h": 16, "x": 0, "y": 0 }
+        ]
+      },
+      "Reptile (two legs)/Armor small": {
+        "fits": ["biped small"],
+        "joints": { "tail": { "at": [-12, 6], "type": "biped" } },
+        "pieces": [{ "sx": 237, "sy": 228, "w": 20, "h": 16, "x": -16, "y": 0 }]
+      },
+      "Reptile (two legs)/Slick small": {
+        "fits": ["biped small"],
+        "joints": { "tail": { "at": [-12, 6], "type": "biped" } },
+        "pieces": [{ "sx": 174, "sy": 228, "w": 20, "h": 16, "x": -16, "y": 0 }]
+      },
+      "Reptile (two legs)/Spotted small": {
+        "fits": ["biped small"],
+        "joints": { "tail": { "at": [-12, 6], "type": "biped" } },
+        "pieces": [{ "sx": 195, "sy": 228, "w": 20, "h": 16, "x": -16, "y": 0 }]
+      },
+      "Reptile (two legs)/Warted small": {
+        "fits": ["biped small"],
+        "joints": { "tail": { "at": [-12, 6], "type": "biped" } },
+        "pieces": [{ "sx": 216, "sy": 228, "w": 20, "h": 16, "x": -16, "y": 0 }]
+      },
+      "Bird/Armor small": {
+        "fits": ["biped small"],
+        "joints": { "tail": { "at": [-16, 14], "type": "biped" } },
+        "pieces": [{ "sx": 321, "sy": 228, "w": 20, "h": 16, "x": -16, "y": 0 }]
+      },
+      "Bird/Feather small": {
+        "fits": ["biped small"],
+        "joints": { "tail": { "at": [-16, 14], "type": "biped" } },
+        "pieces": [{ "sx": 342, "sy": 228, "w": 20, "h": 16, "x": -16, "y": 0 }]
+      },
+      "Bird/Slick small": {
+        "fits": ["biped small"],
+        "joints": { "tail": { "at": [-16, 14], "type": "biped" } },
+        "pieces": [{ "sx": 258, "sy": 228, "w": 20, "h": 16, "x": -16, "y": 0 }]
+      },
+      "Bird/Spotted small": {
+        "fits": ["biped small"],
+        "joints": { "tail": { "at": [-16, 14], "type": "biped" } },
+        "pieces": [{ "sx": 279, "sy": 228, "w": 20, "h": 16, "x": -16, "y": 0 }]
+      },
+      "Bird/Warted small": {
+        "fits": ["biped small"],
+        "joints": { "tail": { "at": [-16, 14], "type": "biped" } },
+        "pieces": [{ "sx": 300, "sy": 228, "w": 20, "h": 16, "x": -16, "y": 0 }]
+      },
+      "Primate/Human 1 small": {
+        "fits": ["ape small"],
+        "pieces": [{ "sx": 105, "sy": 245, "w": 19, "h": 16, "x": -12, "y": 0 }]
+      },
+      "Primate/Human 2 small": {
+        "fits": ["human small"],
+        "pieces": [{ "sx": 131, "sy": 567, "w": 19, "h": 15, "x": -8, "y": 1 }]
+      },
+      "Primate/Human 3 small": {
+        "fits": ["human small"],
+        "pieces": [{ "sx": 151, "sy": 567, "w": 19, "h": 15, "x": -8, "y": 1 }]
+      },
+      "Fish/Coelafish large": {
+        "fits": ["fish large"],
+        "pieces": [
+          { "sx": 0, "sy": 973, "w": 14, "h": 11, "x": -14, "y": 1 },
+          { "sx": 240, "sy": 985, "w": 8, "h": 11, "x": 0, "y": 1 }
+        ]
+      },
+      "Fish/Tackle large": {
+        "fits": ["fish large"],
+        "pieces": [
+          { "sx": 306, "sy": 1067, "w": 11, "h": 5, "x": -11, "y": 1 },
+          { "sx": 325, "sy": 1059, "w": 8, "h": 7, "x": 0, "y": 1 }
+        ]
+      },
+      "Fish/Final Ocean 1 large": {
+        "fits": ["fish large"],
+        "pieces": [
+          { "sx": 18, "sy": 1040, "w": 8, "h": 9, "x": -8, "y": 1 },
+          { "sx": 9, "sy": 1040, "w": 8, "h": 9, "x": 0, "y": 1 }
+        ]
+      },
+      "Fish/Final Ocean 2 large": {
+        "fits": ["fish large"],
+        "pieces": [
+          { "sx": 187, "sy": 1067, "w": 6, "h": 6, "x": -6, "y": 3 },
+          { "sx": 27, "sy": 1040, "w": 8, "h": 9, "x": 0, "y": 0 }
+        ]
+      },
+      "Fish/Final Ocean 3 large": {
+        "fits": ["fish large"],
+        "pieces": [
+          { "sx": 300, "sy": 1019, "w": 5, "h": 10, "x": -5, "y": 1 },
+          { "sx": 36, "sy": 1040, "w": 8, "h": 9, "x": 0, "y": 1 }
+        ]
+      },
+      "Fish/Original large water": {
+        "fits": ["fish large"],
+        "pieces": [
+          { "sx": 423, "sy": 1030, "w": 11, "h": 9, "x": -11, "y": 0 },
+          { "sx": 0, "sy": 1040, "w": 8, "h": 9, "x": 0, "y": 0 }
+        ]
+      },
+      "Fish/Original large land": {
+        "fits": ["fish large land"],
+        "pieces": [
+          { "sx": 90, "sy": 1008, "w": 13, "h": 10, "x": -13, "y": 0 },
+          { "sx": 230, "sy": 1008, "w": 12, "h": 10, "x": 0, "y": 0 }
+        ]
+      },
+      "Amphibian/Armor large": {
+        "fits": ["amphibian large"],
+        "pieces": [
+          { "sx": 181, "sy": 678, "w": 16, "h": 14, "x": -16, "y": 2 },
+          { "sx": 469, "sy": 948, "w": 16, "h": 11, "x": 0, "y": 5 }
+        ]
+      },
+      "Amphibian/Ikustega large": {
+        "fits": ["amphibian large"],
+        "pieces": [
+          { "sx": 431, "sy": 826, "w": 14, "h": 13, "x": -14, "y": 3 },
+          { "sx": 464, "sy": 997, "w": 14, "h": 10, "x": 0, "y": 6 }
+        ]
+      },
+      "Amphibian/Mottle large": {
+        "fits": ["amphibian large"],
+        "pieces": [
+          { "sx": 30, "sy": 973, "w": 14, "h": 11, "x": -14, "y": 5 },
+          { "sx": 479, "sy": 997, "w": 14, "h": 10, "x": 0, "y": 6 }
+        ]
+      },
+      "Amphibian/Scaly large": {
+        "fits": ["amphibian large"],
+        "pieces": [
+          { "sx": 425, "sy": 961, "w": 15, "h": 11, "x": -15, "y": 5 },
+          { "sx": 162, "sy": 997, "w": 16, "h": 10, "x": 0, "y": 6 }
+        ]
+      },
+      "Reptile/Armor large": {
+        "fits": ["reptile large", "reptile large necked", "mammal large"],
+        "pieces": [
+          { "sx": 85, "sy": 279, "w": 16, "h": 16, "x": -16, "y": 0 },
+          { "sx": 68, "sy": 279, "w": 16, "h": 16, "x": 0, "y": 0 }
+        ]
+      },
+      "Reptile/Nautilon large": {
+        "fits": ["reptile large", "reptile large necked", "mammal large"],
+        "pieces": [
+          { "sx": 170, "sy": 279, "w": 16, "h": 16, "x": -16, "y": 0 },
+          { "sx": 153, "sy": 279, "w": 16, "h": 16, "x": 0, "y": 0 }
+        ]
+      },
+      "Reptile/Pronesaurus large": {
+        "fits": ["reptile large", "reptile large necked", "mammal large"],
+        "pieces": [
+          { "sx": 119, "sy": 279, "w": 16, "h": 16, "x": -16, "y": 0 },
+          { "sx": 102, "sy": 279, "w": 16, "h": 16, "x": 0, "y": 0 }
+        ]
+      },
+      "Reptile/Slick large": {
+        "fits": ["reptile large", "mammal large"],
+        "pieces": [
+          { "sx": 459, "sy": 262, "w": 16, "h": 16, "x": -16, "y": 0 },
+          { "sx": 425, "sy": 262, "w": 16, "h": 16, "x": 0, "y": 0 }
+        ]
+      },
+      "Reptile/Slick large necked": {
+        "fits": ["reptile large necked"],
+        "pieces": [
+          { "sx": 493, "sy": 262, "w": 16, "h": 16, "x": -16, "y": 0 },
+          { "sx": 442, "sy": 262, "w": 16, "h": 16, "x": 0, "y": 0 }
+        ]
+      },
+      "Reptile/Spotted large": {
+        "fits": ["reptile large", "reptile large necked", "mammal large"],
+        "pieces": [
+          { "sx": 17, "sy": 279, "w": 16, "h": 16, "x": -16, "y": 0 },
+          { "sx": 0, "sy": 279, "w": 16, "h": 16, "x": 0, "y": 0 }
+        ]
+      },
+      "Reptile/Warted large": {
+        "fits": ["reptile large", "reptile large necked", "mammal large"],
+        "pieces": [
+          { "sx": 51, "sy": 279, "w": 16, "h": 16, "x": -16, "y": 0 },
+          { "sx": 34, "sy": 279, "w": 16, "h": 16, "x": 0, "y": 0 }
+        ]
+      },
+      "Mammal/Cat large": {
+        "fits": ["reptile large", "reptile large necked", "mammal large"],
+        "pieces": [
+          { "sx": 493, "sy": 398, "w": 14, "h": 16, "x": -14, "y": 0 },
+          { "sx": 357, "sy": 279, "w": 16, "h": 16, "x": 0, "y": 0 }
+        ]
+      },
+      "Mammal/Horse large": {
+        "fits": ["reptile large", "reptile large necked", "mammal large"],
+        "pieces": [
+          { "sx": 45, "sy": 415, "w": 14, "h": 16, "x": -14, "y": 0 },
+          { "sx": 80, "sy": 381, "w": 15, "h": 16, "x": 0, "y": 0 }
+        ]
+      },
+      "Mammal/Rabbit large": {
+        "fits": ["reptile large", "reptile large necked", "mammal large"],
+        "pieces": [
+          { "sx": 15, "sy": 415, "w": 14, "h": 16, "x": -14, "y": 0 },
+          { "sx": 374, "sy": 279, "w": 16, "h": 16, "x": 0, "y": 0 }
+        ]
+      },
+      "Mammal/Ramothecus large": {
+        "fits": ["reptile large", "reptile large necked", "mammal large"],
+        "pieces": [
+          { "sx": 90, "sy": 415, "w": 14, "h": 16, "x": -14, "y": 0 },
+          { "sx": 391, "sy": 279, "w": 16, "h": 16, "x": 0, "y": 0 }
+        ]
+      },
+      "Mammal/Rhinoceros large": {
+        "fits": ["reptile large", "reptile large necked", "mammal large"],
+        "pieces": [
+          { "sx": 75, "sy": 415, "w": 14, "h": 16, "x": -14, "y": 0 },
+          { "sx": 96, "sy": 381, "w": 15, "h": 16, "x": 0, "y": 0 }
+        ]
+      },
+      "Reptile/Armor (rearing up) large": {
+        "fits": ["rearing large"],
+        "pieces": [
+          { "sx": 493, "sy": 279, "w": 16, "h": 16, "x": -16, "y": 0 },
+          { "sx": 0, "sy": 449, "w": 13, "h": 16, "x": 0, "y": 0 }
+        ]
+      },
+      "Reptile/Slick (rearing up) large": {
+        "fits": ["rearing large"],
+        "pieces": [
+          { "sx": 442, "sy": 279, "w": 16, "h": 16, "x": -16, "y": 0 },
+          { "sx": 466, "sy": 432, "w": 13, "h": 16, "x": 0, "y": 0 }
+        ]
+      },
+      "Reptile/Spotted (rearing up) large": {
+        "fits": ["rearing large"],
+        "pieces": [
+          { "sx": 459, "sy": 279, "w": 16, "h": 16, "x": -16, "y": 0 },
+          { "sx": 480, "sy": 432, "w": 13, "h": 16, "x": 0, "y": 0 }
+        ]
+      },
+      "Reptile/Warted (rearing up) large": {
+        "fits": ["rearing large"],
+        "pieces": [
+          { "sx": 476, "sy": 279, "w": 16, "h": 16, "x": -16, "y": 0 },
+          { "sx": 494, "sy": 432, "w": 13, "h": 16, "x": 0, "y": 0 }
+        ]
+      },
+      "Reptile (two legs)/Armor large": {
+        "fits": ["biped large"],
+        "joints": { "tail": { "at": [-16, 3], "type": "biped" } },
+        "pieces": [{ "sx": 229, "sy": 177, "w": 27, "h": 16, "x": -16, "y": 0 }]
+      },
+      "Reptile (two legs)/Slick large": {
+        "fits": ["biped large"],
+        "joints": { "tail": { "at": [-16, 3], "type": "biped" } },
+        "pieces": [{ "sx": 145, "sy": 177, "w": 27, "h": 16, "x": -16, "y": 0 }]
+      },
+      "Reptile (two legs)/Spotted large": {
+        "fits": ["biped large"],
+        "joints": { "tail": { "at": [-16, 3], "type": "biped" } },
+        "pieces": [{ "sx": 173, "sy": 177, "w": 27, "h": 16, "x": -16, "y": 0 }]
+      },
+      "Reptile (two legs)/Warted large": {
+        "fits": ["biped large"],
+        "joints": { "tail": { "at": [-16, 3], "type": "biped" } },
+        "pieces": [{ "sx": 201, "sy": 177, "w": 27, "h": 16, "x": -16, "y": 0 }]
+      },
+      "Bird/Armor large": {
+        "fits": ["biped large"],
+        "joints": { "tail": { "at": [-16, 9], "type": "biped" } },
+        "pieces": [{ "sx": 472, "sy": 160, "w": 28, "h": 16, "x": -16, "y": 0 }]
+      },
+      "Bird/Dragon": {
+        "fits": ["biped large"],
+        "joints": { "tail": { "at": [-16, 9], "type": "biped" } },
+        "pieces": [{ "sx": 295, "sy": 160, "w": 29, "h": 16, "x": -16, "y": 0 }]
+      },
+      "Bird/Feather large": {
+        "fits": ["biped large"],
+        "joints": { "tail": { "at": [-16, 9], "type": "biped" } },
+        "pieces": [{ "sx": 0, "sy": 177, "w": 28, "h": 16, "x": -16, "y": 0 }]
+      },
+      "Bird/Gargoyle": {
+        "fits": ["biped large"],
+        "joints": { "tail": { "at": [-16, 9], "type": "biped" } },
+        "pieces": [{ "sx": 277, "sy": 141, "w": 32, "h": 16, "x": -16, "y": 0 }]
+      },
+      "Bird/Slick large": {
+        "fits": ["biped large"],
+        "joints": { "tail": { "at": [-16, 9], "type": "biped" } },
+        "pieces": [{ "sx": 385, "sy": 160, "w": 28, "h": 16, "x": -16, "y": 0 }]
+      },
+      "Bird/Spotted large": {
+        "fits": ["biped large"],
+        "joints": { "tail": { "at": [-16, 9], "type": "biped" } },
+        "pieces": [{ "sx": 414, "sy": 160, "w": 28, "h": 16, "x": -16, "y": 0 }]
+      },
+      "Bird/Warted large": {
+        "fits": ["biped large"],
+        "joints": { "tail": { "at": [-16, 9], "type": "biped" } },
+        "pieces": [{ "sx": 443, "sy": 160, "w": 28, "h": 16, "x": -16, "y": 0 }]
+      },
+      "Primate/Human 1 large": {
+        "fits": ["ape large"],
+        "pieces": [{ "sx": 433, "sy": 211, "w": 21, "h": 16, "x": -15, "y": 0 }]
+      },
+      "Primate/Human 2 large": {
+        "fits": ["human large"],
+        "pieces": [{ "sx": 463, "sy": 194, "w": 22, "h": 16, "x": -10, "y": 0 }]
+      },
+      "Primate/Human 3 large": {
+        "fits": ["human large"],
+        "pieces": [{ "sx": 486, "sy": 194, "w": 22, "h": 16, "x": -10, "y": 0 }]
+      },
+      "Reptile/Elephant": {
+        "fits": ["elephant"],
+        "pieces": [
+          { "sx": 293, "sy": 483, "w": 11, "h": 16, "x": -11, "y": 0 },
+          { "sx": 387, "sy": 500, "w": 10, "h": 16, "x": 0, "y": 0 }
+        ]
+      },
+      "Fish/Eel": {
+        "fits": ["eel"],
+        "pieces": [{ "sx": 201, "sy": 1067, "w": 5, "h": 6, "x": 5, "y": 0 }]
+      }
+    },
+    "tail": {
+      "Fish/Coelafish": {
+        "fits": ["fish", "amphibian", "quadruped"],
+        "pieces": [{ "sx": 476, "sy": 449, "w": 12, "h": 16, "x": -12, "y": -8 }]
+      },
+      "Fish/Eel": {
+        "fits": ["fish"],
+        "pieces": [{ "sx": 366, "sy": 567, "w": 16, "h": 15, "x": -16, "y": -7 }]
+      },
+      "Fish/Final Ocean 1": {
+        "fits": ["fish"],
+        "pieces": [{ "sx": 452, "sy": 432, "w": 13, "h": 16, "x": -13, "y": -8 }]
+      },
+      "Fish/Final Ocean 2": {
+        "fits": ["fish"],
+        "pieces": [{ "sx": 147, "sy": 826, "w": 15, "h": 13, "x": -15, "y": -5 }]
+      },
+      "Fish/Kuraselache": {
+        "fits": ["fish", "amphibian", "quadruped"],
+        "pieces": [{ "sx": 448, "sy": 398, "w": 14, "h": 16, "x": -14, "y": -8 }]
+      },
+      "Fish/Original": {
+        "fits": ["fish", "amphibian", "quadruped"],
+        "pieces": [{ "sx": 318, "sy": 798, "w": 16, "h": 13, "x": -16, "y": -7 }]
+      },
+      "Fish/Teratisu": {
+        "fits": ["fish", "amphibian", "quadruped"],
+        "pieces": [{ "sx": 478, "sy": 615, "w": 12, "h": 15, "x": -12, "y": -8 }]
+      },
+      "Fish/Zinichthys": {
+        "fits": ["fish", "amphibian", "quadruped"],
+        "pieces": [{ "sx": 247, "sy": 567, "w": 16, "h": 15, "x": -16, "y": -8 }]
+      },
+      "Amphibian/Ikustega": {
+        "fits": ["fish", "amphibian", "quadruped", "rearing"],
+        "pieces": [{ "sx": 449, "sy": 551, "w": 23, "h": 15, "x": -23, "y": -7 }]
+      },
+      "Amphibian/Power": {
+        "fits": ["fish", "amphibian", "quadruped", "rearing"],
+        "pieces": [{ "sx": 47, "sy": 567, "w": 20, "h": 15, "x": -20, "y": -7 }]
+      },
+      "Amphibian/Spring": {
+        "fits": ["fish", "amphibian", "quadruped", "rearing"],
+        "pieces": [{ "sx": 132, "sy": 228, "w": 20, "h": 16, "x": -20, "y": -8 }]
+      },
+      "Amphibian/Thorn": {
+        "fits": ["fish", "amphibian", "quadruped", "rearing"],
+        "pieces": [{ "sx": 153, "sy": 228, "w": 20, "h": 16, "x": -20, "y": -8 }]
+      },
+      "Amphibian/Thorny Spring": {
+        "fits": ["fish", "amphibian", "quadruped", "rearing"],
+        "pieces": [{ "sx": 460, "sy": 534, "w": 30, "h": 15, "x": -30, "y": -8 }]
+      },
+      "Reptile/Elephant": {
+        "fits": ["elephant"],
+        "pieces": [{ "sx": 407, "sy": 882, "w": 4, "h": 13, "x": -4, "y": -7 }]
+      },
+      "Reptile/Invincible": {
+        "fits": ["quadruped", "elephant", "rearing"],
+        "pieces": [{ "sx": 332, "sy": 567, "w": 16, "h": 15, "x": -16, "y": -7 }]
+      },
+      "Reptile/Nautilons": {
+        "fits": ["quadruped", "elephant", "rearing"],
+        "pieces": [{ "sx": 356, "sy": 583, "w": 15, "h": 15, "x": -15, "y": -7 }]
+      },
+      "Reptile/Normal": {
+        "fits": ["quadruped", "elephant", "rearing"],
+        "pieces": [{ "sx": 299, "sy": 631, "w": 11, "h": 15, "x": -11, "y": -7 }]
+      },
+      "Reptile/Pronesaurus": {
+        "fits": ["quadruped", "elephant", "rearing"],
+        "pieces": [{ "sx": 315, "sy": 567, "w": 16, "h": 15, "x": -16, "y": -7 }]
+      },
+      "Reptile/Snakes": {
+        "fits": ["quadruped", "elephant", "rearing"],
+        "pieces": [{ "sx": 204, "sy": 279, "w": 16, "h": 16, "x": -16, "y": -8 }]
+      },
+      "Mammal/Cat": {
+        "fits": ["amphibian", "quadruped", "elephant", "primate"],
+        "pieces": [{ "sx": 298, "sy": 1030, "w": 14, "h": 9, "x": -14, "y": -1 }]
+      },
+      "Mammal/Horse": {
+        "fits": ["amphibian", "quadruped", "elephant", "primate"],
+        "pieces": [{ "sx": 17, "sy": 1030, "w": 16, "h": 9, "x": -16, "y": -1 }]
+      },
+      "Mammal/Rabbit": {
+        "fits": ["amphibian", "quadruped", "elephant", "primate"],
+        "pieces": [{ "sx": 455, "sy": 1050, "w": 6, "h": 8, "x": -6, "y": -2 }]
+      },
+      "Mammal/Ramothecus": {
+        "fits": ["amphibian", "quadruped", "elephant", "primate"],
+        "pieces": [{ "sx": 206, "sy": 896, "w": 16, "h": 12, "x": -16, "y": -5 }]
+      },
+      "Mammal/Rhinoceros": {
+        "fits": ["amphibian", "quadruped", "elephant", "primate"],
+        "pieces": [{ "sx": 34, "sy": 1030, "w": 16, "h": 9, "x": -16, "y": -1 }]
+      },
+      "Reptile (two legs)/Invincible": {
+        "fits": ["biped"],
+        "pieces": [{ "sx": 283, "sy": 1030, "w": 14, "h": 9, "x": -14, "y": -1 }]
+      },
+      "Reptile (two legs)/Nautilons": {
+        "fits": ["biped"],
+        "pieces": [{ "sx": 172, "sy": 896, "w": 16, "h": 12, "x": -16, "y": -4 }]
+      },
+      "Reptile (two legs)/Normal": {
+        "fits": ["biped"],
+        "pieces": [{ "sx": 306, "sy": 1059, "w": 9, "h": 7, "x": -9, "y": 1 }]
+      },
+      "Reptile (two legs)/Pronesaurus": {
+        "fits": ["biped"],
+        "pieces": [{ "sx": 484, "sy": 1019, "w": 16, "h": 9, "x": -16, "y": -1 }]
+      },
+      "Reptile (two legs)/Snakes": {
+        "fits": ["biped"],
+        "pieces": [{ "sx": 0, "sy": 381, "w": 15, "h": 16, "x": -15, "y": -8 }]
+      },
+      "Bird/Dragon": {
+        "fits": ["biped"],
+        "pieces": [{ "sx": 0, "sy": 812, "w": 16, "h": 13, "x": -16, "y": -5 }]
+      },
+      "Bird/Fan Shaped": {
+        "fits": ["biped"],
+        "pieces": [{ "sx": 131, "sy": 826, "w": 15, "h": 13, "x": -15, "y": -5 }]
+      },
+      "Bird/Gargoyle": {
+        "fits": ["biped"],
+        "pieces": [{ "sx": 482, "sy": 1059, "w": 14, "h": 6, "x": -14, "y": -5 }]
+      },
+      "Bird/Longtail birds": {
+        "fits": ["biped"],
+        "pieces": [{ "sx": 189, "sy": 896, "w": 16, "h": 12, "x": -16, "y": -6 }]
+      },
+      "Bird/Ptenodons": {
+        "fits": ["biped"],
+        "pieces": [{ "sx": 161, "sy": 1050, "w": 14, "h": 8, "x": -14, "y": -5 }]
+      },
+      "Bird/Snakes": {
+        "fits": ["biped"],
+        "pieces": [{ "sx": 372, "sy": 583, "w": 15, "h": 15, "x": -15, "y": -7 }]
+      },
+      "Bird/Thorn": {
+        "fits": ["biped"],
+        "pieces": [{ "sx": 283, "sy": 678, "w": 16, "h": 14, "x": -16, "y": -6 }]
+      }
+    },
+    "wings": {
+      "Bird/Feather small": {
+        "fits": ["small"],
+        "pieces": [{ "sx": 223, "sy": 120, "w": 25, "h": 19, "x": -13, "y": 0 }]
+      },
+      "Bird/Spotted small": {
+        "fits": ["small"],
+        "pieces": [{ "sx": 273, "sy": 120, "w": 22, "h": 19, "x": -9, "y": 0 }]
+      },
+      "Bird/Feather large": {
+        "fits": ["large"],
+        "pieces": [{ "sx": 351, "sy": 0, "w": 27, "h": 31, "x": -16, "y": 0 }]
+      },
+      "Bird/Spotted large": {
+        "fits": ["large"],
+        "pieces": [{ "sx": 70, "sy": 0, "w": 29, "h": 32, "x": -16, "y": 0 }]
+      },
+      "Bird/Dragon": {
+        "fits": ["small", "large"],
+        "pieces": [{ "sx": 122, "sy": 36, "w": 32, "h": 29, "x": -16, "y": 1 }]
+      },
+      "Bird/Gargoyle": {
+        "fits": ["small", "large"],
+        "pieces": [{ "sx": 467, "sy": 0, "w": 29, "h": 30, "x": -16, "y": 0 }]
+      }
+    },
+    "arms": {
+      "Reptile (two legs)/Armor small": {
+        "fits": ["biped small"],
+        "pieces": [{ "sx": 218, "sy": 1050, "w": 12, "h": 8, "x": -8, "y": 4 }]
+      },
+      "Reptile (two legs)/Slick small": {
+        "fits": ["biped small"],
+        "pieces": [{ "sx": 95, "sy": 1067, "w": 10, "h": 6, "x": -7, "y": 5 }]
+      },
+      "Reptile (two legs)/Spotted small": {
+        "fits": ["biped small"],
+        "pieces": [{ "sx": 106, "sy": 1067, "w": 10, "h": 6, "x": -7, "y": 5 }]
+      },
+      "Reptile (two legs)/Warted small": {
+        "fits": ["biped small"],
+        "pieces": [{ "sx": 117, "sy": 1067, "w": 10, "h": 6, "x": -7, "y": 5 }]
+      },
+      "Primate/Human 1 small": {
+        "fits": ["human small"],
+        "pieces": [{ "sx": 501, "sy": 935, "w": 9, "h": 12, "x": -1, "y": 2 }]
+      },
+      "Primate/Human 1 small bone": {
+        "fits": ["human small"],
+        "pieces": [
+          { "sx": 501, "sy": 935, "w": 9, "h": 12, "x": -1, "y": 2 },
+          { "sx": 191, "sy": 1050, "w": 13, "h": 8, "x": 8, "y": 5 }
+        ]
+      },
+      "Primate/Human 2 small club": {
+        "fits": ["human small"],
+        "pieces": [
+          { "sx": 447, "sy": 753, "w": 12, "h": 14, "x": -5, "y": 2 },
+          { "sx": 56, "sy": 1059, "w": 26, "h": 7, "x": -6, "y": 9 }
+        ]
+      },
+      "Primate/Human 3 small axe": {
+        "fits": ["human small"],
+        "pieces": [
+          { "sx": 447, "sy": 753, "w": 12, "h": 14, "x": -5, "y": 2 },
+          { "sx": 176, "sy": 663, "w": 25, "h": 14, "x": -6, "y": 7 }
+        ]
+      },
+      "Reptile (two legs)/Armor large": {
+        "fits": ["biped large"],
+        "pieces": [{ "sx": 268, "sy": 1030, "w": 14, "h": 9, "x": -8, "y": 1 }]
+      },
+      "Reptile (two legs)/Slick large": {
+        "fits": ["biped large"],
+        "pieces": [{ "sx": 116, "sy": 1050, "w": 14, "h": 8, "x": -8, "y": 2 }]
+      },
+      "Reptile (two legs)/Spotted large": {
+        "fits": ["biped large"],
+        "pieces": [{ "sx": 131, "sy": 1050, "w": 14, "h": 8, "x": -8, "y": 2 }]
+      },
+      "Reptile (two legs)/Warted large": {
+        "fits": ["biped large"],
+        "pieces": [{ "sx": 146, "sy": 1050, "w": 14, "h": 8, "x": -8, "y": 2 }]
+      },
+      "Primate/Human 1 large": {
+        "fits": ["human large"],
+        "pieces": [{ "sx": 323, "sy": 631, "w": 11, "h": 15, "x": -3, "y": 0 }]
+      },
+      "Primate/Human 1 large bone": {
+        "fits": ["human large"],
+        "pieces": [
+          { "sx": 191, "sy": 1050, "w": 13, "h": 8, "x": 8, "y": 5 },
+          { "sx": 323, "sy": 631, "w": 11, "h": 15, "x": -3, "y": 0 }
+        ]
+      },
+      "Primate/Human 2 large club": {
+        "fits": ["human large"],
+        "pieces": [
+          { "sx": 206, "sy": 1059, "w": 15, "h": 7, "x": 5, "y": 9 },
+          { "sx": 254, "sy": 615, "w": 13, "h": 15, "x": -5, "y": 1 },
+          { "sx": 318, "sy": 1067, "w": 11, "h": 5, "x": -6, "y": 11 }
+        ]
+      },
+      "Primate/Human 3 large axe": {
+        "fits": ["human large"],
+        "pieces": [
+          { "sx": 60, "sy": 723, "w": 14, "h": 14, "x": 5, "y": 7 },
+          { "sx": 254, "sy": 615, "w": 13, "h": 15, "x": -5, "y": 1 },
+          { "sx": 330, "sy": 1067, "w": 11, "h": 5, "x": -6, "y": 11 }
+        ]
+      }
+    },
+    "head": {
+      "Fish/Eel": {
+        "fits": ["wide", "eel"],
+        "pieces": [{ "sx": 118, "sy": 1008, "w": 13, "h": 10, "x": 0, "y": -5 }]
+      },
+      "Fish/Final Ocean 1": {
+        "fits": ["wide", "eel"],
+        "pieces": [{ "sx": 117, "sy": 854, "w": 13, "h": 13, "x": 0, "y": -5 }]
+      },
+      "Fish/Final Ocean 2": {
+        "fits": ["wide", "eel"],
+        "pieces": [{ "sx": 15, "sy": 840, "w": 14, "h": 13, "x": 0, "y": -5 }]
+      },
+      "Fish/Final Ocean 3": {
+        "fits": ["wide", "eel"],
+        "pieces": [{ "sx": 30, "sy": 840, "w": 14, "h": 13, "x": 0, "y": -5 }]
+      },
+      "Fish/Kuraselache": {
+        "fits": ["wide", "eel"],
+        "joints": { "horn": { "at": [19, 3], "type": "fish", "chance": 0.3 } },
+        "pieces": [{ "sx": 386, "sy": 826, "w": 14, "h": 13, "x": 0, "y": -5 }]
+      },
+      "Fish/Original": {
+        "fits": ["wide", "eel"],
+        "joints": { "horn": { "at": [19, 3], "type": "fish", "chance": 0.3 } },
+        "pieces": [{ "sx": 371, "sy": 826, "w": 14, "h": 13, "x": 0, "y": -5 }]
+      },
+      "Fish/Swordfish": {
+        "fits": ["wide", "eel"],
+        "joints": { "horn": { "at": [19, 3], "type": "fish", "chance": 0.3 } },
+        "pieces": [{ "sx": 104, "sy": 896, "w": 16, "h": 12, "x": 0, "y": -5 }]
+      },
+      "Fish/Zinichthy": {
+        "fits": ["wide", "eel"],
+        "joints": { "horn": { "at": [19, 3], "type": "fish", "chance": 0.3 } },
+        "pieces": [{ "sx": 401, "sy": 826, "w": 14, "h": 13, "x": 0, "y": -5 }]
+      },
+      "Amphibian/Fierce": {
+        "fits": ["wide", "narrow", "eel"],
+        "joints": {
+          "horn": { "at": [10, 2], "type": "amphibian", "chance": 0.3 },
+          "crest": { "at": [1, 0], "type": "amphibian", "chance": 0.3 }
+        },
+        "pieces": [{ "sx": 476, "sy": 826, "w": 14, "h": 13, "x": 0, "y": -5 }]
+      },
+      "Amphibian/Frog": {
+        "fits": ["wide", "narrow", "eel"],
+        "joints": {
+          "horn": { "at": [10, 2], "type": "amphibian", "chance": 0.3 },
+          "crest": { "at": [1, 0], "type": "amphibian", "chance": 0.3 }
+        },
+        "pieces": [{ "sx": 416, "sy": 826, "w": 14, "h": 13, "x": 0, "y": -5 }]
+      },
+      "Amphibian/Ikustega": {
+        "fits": ["wide", "narrow", "eel"],
+        "joints": {
+          "horn": { "at": [10, 2], "type": "amphibian", "chance": 0.3 },
+          "crest": { "at": [1, 0], "type": "amphibian", "chance": 0.3 }
+        },
+        "pieces": [{ "sx": 446, "sy": 826, "w": 14, "h": 13, "x": 0, "y": -5 }]
+      },
+      "Amphibian/Tusking": {
+        "fits": ["wide", "narrow", "eel"],
+        "joints": {
+          "horn": { "at": [10, 2], "type": "amphibian", "chance": 0.3 },
+          "crest": { "at": [1, 0], "type": "amphibian", "chance": 0.3 }
+        },
+        "pieces": [{ "sx": 461, "sy": 826, "w": 14, "h": 13, "x": 0, "y": -5 }]
+      },
+      "Reptile/Brosaurus": {
+        "fits": ["wide", "narrow", "human"],
+        "joints": {
+          "horn": { "at": [13, 2], "type": "reptile", "chance": 0.3 },
+          "crest": { "at": [4, 0], "type": "reptile", "chance": 0.3 }
+        },
+        "pieces": [{ "sx": 27, "sy": 935, "w": 12, "h": 12, "x": 0, "y": -4 }]
+      },
+      "Reptile/Elephant": {
+        "fits": ["wide", "narrow", "human"],
+        "pieces": [
+          { "sx": 266, "sy": 738, "w": 13, "h": 14, "x": 8, "y": -12 },
+          { "sx": 425, "sy": 279, "w": 16, "h": 16, "x": 0, "y": -8 }
+        ]
+      },
+      "Reptile/Longtailed birds": {
+        "fits": ["wide", "narrow", "human"],
+        "joints": {
+          "horn": { "at": [13, 2], "type": "reptile", "chance": 0.3 },
+          "crest": { "at": [4, 0], "type": "reptile", "chance": 0.3 }
+        },
+        "pieces": [{ "sx": 491, "sy": 826, "w": 14, "h": 13, "x": 0, "y": -5 }]
+      },
+      "Reptile/Omosaurus": {
+        "fits": ["wide", "narrow", "human"],
+        "joints": {
+          "horn": { "at": [13, 2], "type": "reptile", "chance": 0.3 },
+          "crest": { "at": [4, -1], "type": "reptile", "chance": 0.3 }
+        },
+        "pieces": [{ "sx": 224, "sy": 738, "w": 13, "h": 14, "x": 0, "y": -6 }]
+      },
+      "Reptile/Phamcys": {
+        "fits": ["wide", "narrow", "human"],
+        "joints": {
+          "horn": { "at": [13, 2], "type": "reptile", "chance": 0.3 },
+          "crest": { "at": [4, 0], "type": "reptile", "chance": 0.3 }
+        },
+        "pieces": [{ "sx": 15, "sy": 723, "w": 14, "h": 14, "x": 0, "y": -6 }]
+      },
+      "Reptile/Phonocos": {
+        "fits": ["wide", "narrow", "human"],
+        "joints": {
+          "horn": { "at": [13, 2], "type": "reptile", "chance": 0.3 },
+          "crest": { "at": [4, 0], "type": "reptile", "chance": 0.3 }
+        },
+        "pieces": [{ "sx": 30, "sy": 723, "w": 14, "h": 14, "x": 0, "y": -6 }]
+      },
+      "Reptile/Pitsaurus": {
+        "fits": ["wide", "narrow", "human"],
+        "joints": {
+          "horn": { "at": [13, 2], "type": "reptile", "chance": 0.3 },
+          "crest": { "at": [4, 0], "type": "reptile", "chance": 0.3 }
+        },
+        "pieces": [{ "sx": 151, "sy": 922, "w": 13, "h": 12, "x": 0, "y": -4 }]
+      },
+      "Reptile/Ptenodons": {
+        "fits": ["wide", "narrow", "human"],
+        "joints": {
+          "horn": { "at": [13, 2], "type": "reptile", "chance": 0.3 },
+          "crest": { "at": [4, 0], "type": "reptile", "chance": 0.3 }
+        },
+        "pieces": [{ "sx": 89, "sy": 854, "w": 13, "h": 13, "x": 0, "y": -5 }]
+      },
+      "Reptile/Toracodons": {
+        "fits": ["wide", "narrow", "human"],
+        "joints": {
+          "horn": { "at": [13, 2], "type": "reptile", "chance": 0.3 },
+          "crest": { "at": [4, 0], "type": "reptile", "chance": 0.3 }
+        },
+        "pieces": [{ "sx": 121, "sy": 896, "w": 16, "h": 12, "x": 0, "y": -4 }]
+      },
+      "Reptile/Tritop": {
+        "fits": ["wide", "narrow", "human"],
+        "joints": {
+          "horn": { "at": [13, 2], "type": "reptile", "chance": 0.3 },
+          "crest": { "at": [4, 0], "type": "reptile", "chance": 0.3 }
+        },
+        "pieces": [{ "sx": 137, "sy": 922, "w": 13, "h": 12, "x": 0, "y": -4 }]
+      },
+      "Reptile/Tyrasaurus": {
+        "fits": ["wide", "narrow", "human"],
+        "joints": {
+          "horn": { "at": [13, 0], "type": "reptile", "chance": 0.3 },
+          "crest": { "at": [4, 0], "type": "reptile", "chance": 0.3 }
+        },
+        "pieces": [{ "sx": 238, "sy": 738, "w": 13, "h": 14, "x": 0, "y": -6 }]
+      },
+      "Bird/Dragon": {
+        "fits": ["wide", "narrow", "human"],
+        "joints": {
+          "horn": { "at": [13, 2], "type": "reptile", "chance": 0.3 },
+          "crest": { "at": [4, 0], "type": "reptile", "chance": 0.3 }
+        },
+        "pieces": [{ "sx": 163, "sy": 826, "w": 15, "h": 13, "x": 0, "y": -5 }]
+      },
+      "Bird/Gargoyle": {
+        "fits": ["wide", "narrow", "human"],
+        "joints": {
+          "horn": { "at": [13, 2], "type": "reptile", "chance": 0.3 },
+          "crest": { "at": [4, 0], "type": "gargoyle" }
+        },
+        "pieces": [{ "sx": 75, "sy": 723, "w": 14, "h": 14, "x": 0, "y": -6 }]
+      },
+      "Mammal/Cat": {
+        "fits": ["wide", "narrow", "human"],
+        "joints": {
+          "horn": { "at": [13, 1], "type": "mammal", "chance": 0.3 },
+          "crest": { "at": [4, 0], "type": "mammal", "chance": 0.3 }
+        },
+        "pieces": [{ "sx": 103, "sy": 854, "w": 13, "h": 13, "x": 0, "y": -5 }]
+      },
+      "Mammal/Dog": {
+        "fits": ["wide", "narrow", "human"],
+        "joints": {
+          "horn": { "at": [13, 1], "type": "mammal", "chance": 0.3 },
+          "crest": { "at": [4, 0], "type": "mammal", "chance": 0.3 }
+        },
+        "pieces": [{ "sx": 388, "sy": 583, "w": 15, "h": 15, "x": 0, "y": -7 }]
+      },
+      "Mammal/Fierce": {
+        "fits": ["wide", "narrow", "human"],
+        "joints": {
+          "horn": { "at": [13, 1], "type": "mammal", "chance": 0.3 },
+          "crest": { "at": [4, 0], "type": "mammal", "chance": 0.3 }
+        },
+        "pieces": [{ "sx": 300, "sy": 599, "w": 14, "h": 15, "x": 0, "y": -7 }]
+      },
+      "Mammal/Hippo": {
+        "fits": ["wide", "narrow", "human"],
+        "joints": {
+          "horn": { "at": [13, 1], "type": "mammal", "chance": 0.3 },
+          "crest": { "at": [4, 0], "type": "mammal", "chance": 0.3 }
+        },
+        "pieces": [{ "sx": 488, "sy": 798, "w": 16, "h": 13, "x": 0, "y": -5 }]
+      },
+      "Mammal/Horse": {
+        "fits": ["wide", "narrow", "human"],
+        "joints": {
+          "horn": { "at": [13, 1], "type": "mammal", "chance": 0.3 },
+          "crest": { "at": [4, 0], "type": "mammal", "chance": 0.3 }
+        },
+        "pieces": [{ "sx": 128, "sy": 381, "w": 15, "h": 16, "x": 0, "y": -8 }]
+      },
+      "Mammal/Mouse": {
+        "fits": ["wide", "narrow", "human"],
+        "joints": {
+          "horn": { "at": [13, 1], "type": "mammal", "chance": 0.3 },
+          "crest": { "at": [4, 0], "type": "mammal", "chance": 0.3 }
+        },
+        "pieces": [{ "sx": 285, "sy": 599, "w": 14, "h": 15, "x": 0, "y": -7 }]
+      },
+      "Mammal/Rabbit": {
+        "fits": ["wide", "narrow", "human"],
+        "joints": {
+          "horn": { "at": [13, 1], "type": "mammal", "chance": 0.3 },
+          "crest": { "at": [4, 0], "type": "rabbit" }
+        },
+        "pieces": [{ "sx": 143, "sy": 466, "w": 12, "h": 16, "x": 1, "y": -8 }]
+      },
+      "Mammal/Ramothecus": {
+        "fits": ["wide", "narrow", "human"],
+        "joints": {
+          "horn": { "at": [13, 3], "type": "ape", "chance": 0.3 },
+          "crest": { "at": [4, 2], "type": "mammal", "chance": 0.3 }
+        },
+        "pieces": [{ "sx": 0, "sy": 840, "w": 14, "h": 13, "x": 1, "y": -5 }]
+      },
+      "Mammal/Rhinoceros": {
+        "fits": ["wide", "narrow", "human"],
+        "joints": {
+          "horn": { "at": [13, 1], "type": "mammal", "chance": 0.3 },
+          "crest": { "at": [4, 0], "type": "mammal", "chance": 0.3 }
+        },
+        "pieces": [{ "sx": 105, "sy": 415, "w": 14, "h": 16, "x": 0, "y": -8 }]
+      },
+      "Primate/Human 1": {
+        "fits": ["wide", "narrow"],
+        "joints": { "horn": { "at": [12, 3], "type": "ape", "chance": 0.3 } },
+        "pieces": [{ "sx": 252, "sy": 738, "w": 13, "h": 14, "x": -1, "y": -4 }]
+      },
+      "Primate/Human 2": {
+        "fits": ["wide", "narrow"],
+        "pieces": [{ "sx": 240, "sy": 615, "w": 13, "h": 15, "x": -4, "y": -6 }]
+      },
+      "Primate/Human 1 upright": {
+        "fits": ["human"],
+        "joints": { "horn": { "at": [15, 0], "type": "ape", "chance": 0.3 } },
+        "pieces": [{ "sx": 252, "sy": 738, "w": 13, "h": 14, "x": 2, "y": -7 }]
+      },
+      "Primate/Human 2 upright": {
+        "fits": ["human"],
+        "pieces": [{ "sx": 240, "sy": 615, "w": 13, "h": 15, "x": -1, "y": -9 }]
+      }
+    },
+    "horn": {
+      "Fish/Angler": {
+        "fits": ["fish"],
+        "pieces": [{ "sx": 204, "sy": 1030, "w": 15, "h": 9, "x": -8, "y": -12 }]
+      },
+      "Fish/Original": {
+        "fits": ["fish"],
+        "pieces": [{ "sx": 34, "sy": 1074, "w": 12, "h": 2, "x": -8, "y": -3 }]
+      },
+      "Fish/Spiraled": {
+        "fits": ["fish"],
+        "pieces": [{ "sx": 422, "sy": 1067, "w": 16, "h": 4, "x": -8, "y": -4 }]
+      },
+      "Fish/Swordfish": {
+        "fits": ["fish"],
+        "pieces": [{ "sx": 15, "sy": 1074, "w": 12, "h": 3, "x": -8, "y": -3 }]
+      },
+      "Amphibian/Big": {
+        "fits": ["amphibian"],
+        "pieces": [{ "sx": 155, "sy": 1059, "w": 16, "h": 7, "x": -8, "y": -13 }]
+      },
+      "Amphibian/Dual": {
+        "fits": ["amphibian"],
+        "pieces": [{ "sx": 179, "sy": 997, "w": 16, "h": 10, "x": -8, "y": -11 }]
+      },
+      "Amphibian/Feeler": {
+        "fits": ["amphibian"],
+        "pieces": [{ "sx": 220, "sy": 1030, "w": 15, "h": 9, "x": -7, "y": -15 }]
+      },
+      "Amphibian/Original": {
+        "fits": ["amphibian"],
+        "pieces": [{ "sx": 256, "sy": 1040, "w": 5, "h": 9, "x": 1, "y": -10 }]
+      },
+      "Reptile/Dual": {
+        "fits": ["reptile"],
+        "pieces": [{ "sx": 249, "sy": 678, "w": 16, "h": 14, "x": -8, "y": -14 }]
+      },
+      "Reptile/Forehead": {
+        "fits": ["reptile"],
+        "pieces": [{ "sx": 497, "sy": 1059, "w": 13, "h": 6, "x": -8, "y": -9 }]
+      },
+      "Reptile/Muzzle": {
+        "fits": ["reptile"],
+        "pieces": [{ "sx": 272, "sy": 1019, "w": 6, "h": 10, "x": -4, "y": -10 }]
+      },
+      "Reptile/Spiraled": {
+        "fits": ["reptile"],
+        "pieces": [{ "sx": 425, "sy": 973, "w": 12, "h": 11, "x": -5, "y": -14 }]
+      },
+      "Bird/Dragon": {
+        "fits": ["reptile"],
+        "pieces": [{ "sx": 420, "sy": 768, "w": 8, "h": 14, "x": -5, "y": -16 }]
+      },
+      "Mammal/Dual": {
+        "fits": ["mammal", "ape"],
+        "pieces": [{ "sx": 300, "sy": 678, "w": 16, "h": 14, "x": -8, "y": -14 }]
+      },
+      "Mammal/Forehead": {
+        "fits": ["mammal", "ape"],
+        "pieces": [{ "sx": 85, "sy": 1050, "w": 15, "h": 8, "x": -8, "y": -11 }]
+      },
+      "Mammal/Muzzle": {
+        "fits": ["mammal"],
+        "pieces": [{ "sx": 393, "sy": 1059, "w": 6, "h": 7, "x": -3, "y": -7 }]
+      },
+      "Mammal/Spiraled": {
+        "fits": ["mammal", "ape"],
+        "pieces": [{ "sx": 438, "sy": 973, "w": 12, "h": 11, "x": -5, "y": -14 }]
+      }
+    },
+    "crest": {
+      "Amphibian/Jeprol": {
+        "fits": ["amphibian"],
+        "pieces": [{ "sx": 14, "sy": 935, "w": 12, "h": 12, "x": -12, "y": -8 }]
+      },
+      "Amphibian/Kerll": {
+        "fits": ["amphibian"],
+        "pieces": [{ "sx": 264, "sy": 567, "w": 16, "h": 15, "x": -16, "y": -7 }]
+      },
+      "Amphibian/Morimar": {
+        "fits": ["amphibian"],
+        "pieces": [{ "sx": 340, "sy": 583, "w": 15, "h": 15, "x": -15, "y": -8 }]
+      },
+      "Amphibian/Wooper": {
+        "fits": ["amphibian"],
+        "pieces": [{ "sx": 104, "sy": 768, "w": 11, "h": 14, "x": -11, "y": -8 }]
+      },
+      "Reptile/Horned Helmet": {
+        "fits": ["reptile", "rabbit"],
+        "pieces": [{ "sx": 298, "sy": 567, "w": 16, "h": 15, "x": -16, "y": -11 }]
+      },
+      "Reptile/Ptenodons Crest": {
+        "fits": ["reptile", "rabbit"],
+        "pieces": [{ "sx": 138, "sy": 896, "w": 16, "h": 12, "x": -16, "y": -11 }]
+      },
+      "Reptile/Tritops Helmet": {
+        "fits": ["reptile", "rabbit"],
+        "pieces": [{ "sx": 493, "sy": 364, "w": 15, "h": 16, "x": -15, "y": -12 }]
+      },
+      "Bird/Dragon": {
+        "fits": ["reptile", "rabbit"],
+        "pieces": [{ "sx": 408, "sy": 279, "w": 16, "h": 16, "x": -16, "y": -12 }]
+      },
+      "Bird/Gargoyle": {
+        "fits": ["gargoyle", "rabbit"],
+        "pieces": [{ "sx": 198, "sy": 882, "w": 8, "h": 13, "x": -9, "y": -9 }]
+      },
+      "Mammal/Bull": {
+        "fits": ["mammal", "rabbit"],
+        "pieces": [{ "sx": 365, "sy": 500, "w": 10, "h": 16, "x": -11, "y": -16, "back": true }]
+      },
+      "Mammal/Deer": {
+        "fits": ["mammal", "rabbit"],
+        "pieces": [{ "sx": 325, "sy": 95, "w": 15, "h": 21, "x": -15, "y": -16, "back": true }]
+      },
+      "Mammal/Mane": {
+        "fits": ["mammal", "rabbit"],
+        "pieces": [{ "sx": 356, "sy": 95, "w": 12, "h": 21, "x": -12, "y": -9, "back": true }]
+      },
+      "Mammal/Moose": {
+        "fits": ["mammal", "rabbit"],
+        "pieces": [{ "sx": 95, "sy": 95, "w": 16, "h": 24, "x": -16, "y": -16, "back": true }]
+      },
+      "Mammal/Rabbit": {
+        "fits": ["rabbit"],
+        "pieces": [{ "sx": 292, "sy": 95, "w": 10, "h": 22, "x": -10, "y": -14, "back": true }]
+      },
+      "Mammal/Sheep": {
+        "fits": ["mammal", "rabbit"],
+        "pieces": [{ "sx": 424, "sy": 432, "w": 13, "h": 16, "x": -14, "y": -10, "back": true }]
+      }
+    },
+    "fin": {
+      "Fish/Kuraselache small": {
+        "fits": ["fish small"],
+        "pieces": [{ "sx": 435, "sy": 1030, "w": 11, "h": 9, "x": -5, "y": -10 }]
+      },
+      "Fish/Original small": {
+        "fits": ["fish small"],
+        "pieces": [{ "sx": 205, "sy": 1050, "w": 12, "h": 8, "x": -5, "y": -9 }]
+      },
+      "Fish/Sailing small": {
+        "fits": ["fish small"],
+        "pieces": [{ "sx": 412, "sy": 973, "w": 12, "h": 11, "x": -6, "y": -12 }]
+      },
+      "Amphibian/Edasaurus small": {
+        "fits": ["amphibian small"],
+        "pieces": [{ "sx": 255, "sy": 599, "w": 14, "h": 15, "x": -7, "y": -15 }]
+      },
+      "Amphibian/Jumping small": {
+        "fits": ["amphibian small"],
+        "pieces": [{ "sx": 281, "sy": 567, "w": 16, "h": 15, "x": -8, "y": -15 }]
+      },
+      "Amphibian/Original small": {
+        "fits": ["amphibian small"],
+        "pieces": [{ "sx": 240, "sy": 599, "w": 14, "h": 15, "x": -7, "y": -15 }]
+      },
+      "Amphibian/Thorn small": {
+        "fits": ["amphibian small"],
+        "pieces": [{ "sx": 408, "sy": 909, "w": 15, "h": 12, "x": -8, "y": -12 }]
+      },
+      "Amphibian/Vestigal Sharks small": {
+        "fits": ["amphibian small"],
+        "pieces": [{ "sx": 335, "sy": 798, "w": 16, "h": 13, "x": -8, "y": -14 }]
+      },
+      "Reptile/Edasaurus small": {
+        "fits": ["reptile small", "reptile small necked"],
+        "pieces": [{ "sx": 243, "sy": 1008, "w": 12, "h": 10, "x": -5, "y": -14 }]
+      },
+      "Reptile/Edasaurus (rearing up) small": {
+        "fits": ["rearing small"],
+        "pieces": [{ "sx": 139, "sy": 1019, "w": 9, "h": 10, "x": -3, "y": -15 }]
+      },
+      "Reptile/Pronesaurus small": {
+        "fits": ["reptile small", "reptile small necked"],
+        "pieces": [{ "sx": 270, "sy": 599, "w": 14, "h": 15, "x": -6, "y": -15 }]
+      },
+      "Reptile/Pronesaurus (rearing up) small": {
+        "fits": ["rearing small"],
+        "pieces": [{ "sx": 255, "sy": 935, "w": 11, "h": 12, "x": -6, "y": -14 }]
+      },
+      "Reptile/Segosaurus small": {
+        "fits": ["reptile small", "reptile small necked"],
+        "pieces": [{ "sx": 45, "sy": 723, "w": 14, "h": 14, "x": -6, "y": -14 }]
+      },
+      "Reptile/Segosaurus (rearing up) small": {
+        "fits": ["rearing small"],
+        "pieces": [{ "sx": 335, "sy": 631, "w": 11, "h": 15, "x": -6, "y": -15 }]
+      },
+      "Reptile (two legs)/Edasaurus small": {
+        "fits": ["biped small"],
+        "pieces": [{ "sx": 377, "sy": 517, "w": 8, "h": 16, "x": -2, "y": -16 }]
+      },
+      "Reptile (two legs)/Pronesaurus small": {
+        "fits": ["biped small"],
+        "pieces": [{ "sx": 393, "sy": 534, "w": 6, "h": 16, "x": 0, "y": -16 }]
+      },
+      "Reptile (two legs)/Segosaurus small": {
+        "fits": ["biped small"],
+        "pieces": [{ "sx": 386, "sy": 534, "w": 6, "h": 16, "x": 0, "y": -16 }]
+      },
+      "Fish/Kuraselache large": {
+        "fits": ["fish large"],
+        "pieces": [{ "sx": 15, "sy": 973, "w": 14, "h": 11, "x": -6, "y": -11 }]
+      },
+      "Fish/Original large": {
+        "fits": ["fish large"],
+        "pieces": [{ "sx": 467, "sy": 1019, "w": 16, "h": 9, "x": -8, "y": -9 }]
+      },
+      "Fish/Sailing large": {
+        "fits": ["fish large"],
+        "pieces": [{ "sx": 408, "sy": 262, "w": 16, "h": 16, "x": -8, "y": -16 }]
+      },
+      "Amphibian/Edasaurus large": {
+        "fits": ["amphibian large"],
+        "pieces": [{ "sx": 48, "sy": 141, "w": 21, "h": 18, "x": -6, "y": -18 }]
+      },
+      "Amphibian/Jumping large": {
+        "fits": ["amphibian large"],
+        "pieces": [{ "sx": 114, "sy": 141, "w": 32, "h": 17, "x": -16, "y": -17 }]
+      },
+      "Amphibian/Original large": {
+        "fits": ["amphibian large"],
+        "pieces": [{ "sx": 228, "sy": 141, "w": 22, "h": 17, "x": -8, "y": -18 }]
+      },
+      "Amphibian/Thorn large": {
+        "fits": ["amphibian large"],
+        "pieces": [{ "sx": 180, "sy": 141, "w": 23, "h": 17, "x": -8, "y": -17 }]
+      },
+      "Amphibian/Vestigal Sharks large": {
+        "fits": ["amphibian large"],
+        "pieces": [{ "sx": 148, "sy": 783, "w": 30, "h": 13, "x": -16, "y": -15 }]
+      },
+      "Reptile/Edasaurus large": {
+        "fits": ["reptile large"],
+        "pieces": [{ "sx": 319, "sy": 194, "w": 23, "h": 16, "x": -8, "y": -17 }]
+      },
+      "Reptile/Edasaurus large necked": {
+        "fits": ["reptile large necked"],
+        "pieces": [{ "sx": 274, "sy": 551, "w": 24, "h": 15, "x": -8, "y": -16 }]
+      },
+      "Reptile/Edasaurus (rearing up) large": {
+        "fits": ["rearing large"],
+        "pieces": [{ "sx": 400, "sy": 567, "w": 16, "h": 15, "x": -8, "y": -16 }]
+      },
+      "Reptile/Pronesaurus large": {
+        "fits": ["reptile large", "reptile large necked"],
+        "pieces": [{ "sx": 440, "sy": 120, "w": 28, "h": 18, "x": -12, "y": -18 }]
+      },
+      "Reptile/Pronesaurus (rearing up) large": {
+        "fits": ["rearing large"],
+        "pieces": [{ "sx": 110, "sy": 678, "w": 19, "h": 14, "x": -11, "y": -14 }]
+      },
+      "Reptile/Segosaurus large": {
+        "fits": ["reptile large", "reptile large necked"],
+        "pieces": [{ "sx": 195, "sy": 120, "w": 27, "h": 19, "x": -12, "y": -19 }]
+      },
+      "Reptile/Segosaurus (rearing up) large": {
+        "fits": ["rearing large"],
+        "pieces": [{ "sx": 70, "sy": 141, "w": 21, "h": 18, "x": -12, "y": -18 }]
+      },
+      "Reptile (two legs)/Edasaurus large": {
+        "fits": ["biped large"],
+        "pieces": [{ "sx": 257, "sy": 95, "w": 10, "h": 23, "x": -6, "y": -26 }]
+      },
+      "Reptile (two legs)/Pronesaurus large": {
+        "fits": ["biped large"],
+        "pieces": [{ "sx": 393, "sy": 36, "w": 12, "h": 28, "x": -7, "y": -31 }]
+      },
+      "Reptile (two legs)/Segosaurus large": {
+        "fits": ["biped large"],
+        "pieces": [{ "sx": 0, "sy": 67, "w": 12, "h": 27, "x": -7, "y": -30 }]
+      },
+      "Bird/Dragon": {
+        "fits": ["dragon"],
+        "pieces": [{ "sx": 247, "sy": 36, "w": 13, "h": 29, "x": -7, "y": -32 }]
+      }
+    }
+  }
+}
