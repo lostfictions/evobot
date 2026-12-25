@@ -7,8 +7,8 @@
   "type": "module",
   "main": "dist/main.js",
   "scripts": {
-    "start": "NODE_ENV=production node src/main.ts",
-    "dev": "NODE_ENV=development node src/main.ts -- local",
+    "start": "NODE_ENV=production node --env-file-if-exists=.env src/main.ts",
+    "dev": "NODE_ENV=development node --env-file-if-exists=.env src/main.ts -- local",
     "debug-creatures": "node src/debug-creatures.ts",
     "debug-scenes": "node src/debug-scenes.ts",
     "test": "pnpm run --no-bail '/^test:/'",
