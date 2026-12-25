@@ -22,9 +22,6 @@ jobs:
         env:
           NODE_ENV: "production"
           MASTODON_TOKEN: ${{ secrets.MASTODON_TOKEN }}
-          MASTODON_TOKEN_ORIG: ${{ secrets.MASTODON_TOKEN_ORIG }}
           BSKY_USERNAME: ${{ secrets.BSKY_USERNAME }}
           BSKY_PASSWORD: ${{ secrets.BSKY_PASSWORD }}
-          BSKY_USERNAME_ORIG: ${{ secrets.BSKY_USERNAME_ORIG }}
-          BSKY_PASSWORD_ORIG: ${{ secrets.BSKY_PASSWORD_ORIG }}
           SENTRY_DSN: ${{ secrets.SENTRY_DSN }}
