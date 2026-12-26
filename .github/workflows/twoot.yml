@@ -3,17 +3,41 @@ name: twoot on a schedule
 on:
   workflow_dispatch:
   schedule:
-    - cron: "41 2,5,8,11,14,17,20,23 * * *"
+    # gh delays and drops scheduled runs. try every hour and cancel the run unless a post is due
+    - cron: "41 * * * *"
+
+env:
+  MIN_POST_AGE_MINUTES: 150
+
+concurrency:
+  group: twoot
 
 jobs:
   scheduled:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # 4.2.2
-      - uses: pnpm/action-setup@ac5bf11548bf5e19b8aadb8182072616590fa4a6
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/checkout@v7.0.1
+        with:
+          # disjoint branch to track last successful twoot
+          ref: "orphan"
+          path: "orphan"
+      - name: cancel unless twoot is due
+        working-directory: orphan
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          age=$(( ($(date +%s) - $(git log -1 --format=%ct)) / 60 ))
+          echo "last twoot was $age minutes ago"
+          if [ "$GITHUB_EVENT_NAME" = "schedule" ] && [ "$age" -lt "$MIN_POST_AGE_MINUTES" ]; then
+            gh run cancel "$GITHUB_RUN_ID"
+            sleep 300 # cancelling takes a sec, don't let the next step start
+            exit 1
+          fi
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # 6.1.1
         with:
           run_install: false
-      - uses: actions/setup-node@39370e3970a6d050c480ffad4ff0ed4d3fdee5af # 4.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version-file: ".node-version"
           cache: "pnpm"
@@ -25,3 +49,10 @@ jobs:
           BSKY_USERNAME: ${{ secrets.BSKY_USERNAME }}
           BSKY_PASSWORD: ${{ secrets.BSKY_PASSWORD }}
           SENTRY_DSN: ${{ secrets.SENTRY_DSN }}
+      - name: record post time
+        working-directory: orphan
+        run: |
+          git config user.name "Automated"
+          git config user.email "actions@users.noreply.github.com"
+          git commit --allow-empty -m "Posted: $(date -u)"
+          git push
