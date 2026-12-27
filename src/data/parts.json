@@ -507,7 +507,7 @@
       "joints": {
         "body": { "at": [0, 0], "type": "eel" },
         "legs": { "at": [0, -9], "type": "eel" },
-        "head": { "at": [8, -12], "type": "eel" }
+        "head": { "at": [7, -12], "type": "wide" }
       },
       "order": ["horn", "crest", "head", "crest", "legs", "body"]
     },
@@ -1929,51 +1929,51 @@
     },
     "head": {
       "Fish/Eel": {
-        "fits": ["wide", "eel"],
+        "fits": ["wide"],
         "pieces": [{ "sx": 118, "sy": 1008, "w": 13, "h": 10, "x": 0, "y": -5 }]
       },
       "Fish/Final Ocean 1": {
-        "fits": ["wide", "eel"],
+        "fits": ["wide"],
         "pieces": [{ "sx": 117, "sy": 854, "w": 13, "h": 13, "x": 0, "y": -5 }]
       },
       "Fish/Final Ocean 2": {
-        "fits": ["wide", "eel"],
+        "fits": ["wide"],
         "pieces": [{ "sx": 15, "sy": 840, "w": 14, "h": 13, "x": 0, "y": -5 }]
       },
       "Fish/Final Ocean 3": {
-        "fits": ["wide", "eel"],
+        "fits": ["wide"],
         "pieces": [{ "sx": 30, "sy": 840, "w": 14, "h": 13, "x": 0, "y": -5 }]
       },
       "Fish/Final Ocean 4": {
-        "fits": ["wide", "narrow", "human", "eel"],
+        "fits": ["wide", "narrow", "human"],
         "pieces": [{ "sx": 165, "sy": 922, "w": 13, "h": 12, "x": 0, "y": -5 }]
       },
       "Fish/Kuraselache": {
-        "fits": ["wide", "eel"],
+        "fits": ["wide"],
         "joints": { "horn": { "at": [19, 3], "type": "fish", "chance": 0.3 } },
         "pieces": [{ "sx": 386, "sy": 826, "w": 14, "h": 13, "x": 0, "y": -5 }]
       },
       "Fish/Original": {
-        "fits": ["wide", "eel"],
+        "fits": ["wide"],
         "joints": { "horn": { "at": [19, 3], "type": "fish", "chance": 0.3 } },
         "pieces": [{ "sx": 371, "sy": 826, "w": 14, "h": 13, "x": 0, "y": -5 }]
       },
       "Fish/Ray": {
-        "fits": ["wide", "narrow", "human", "eel"],
+        "fits": ["wide", "narrow", "human"],
         "pieces": [{ "sx": 231, "sy": 1050, "w": 12, "h": 8, "x": 0, "y": -3 }]
       },
       "Fish/Swordfish": {
-        "fits": ["wide", "eel"],
+        "fits": ["wide"],
         "joints": { "horn": { "at": [19, 3], "type": "fish", "chance": 0.3 } },
         "pieces": [{ "sx": 104, "sy": 896, "w": 16, "h": 12, "x": 0, "y": -5 }]
       },
       "Fish/Zinichthy": {
-        "fits": ["wide", "eel"],
+        "fits": ["wide"],
         "joints": { "horn": { "at": [19, 3], "type": "fish", "chance": 0.3 } },
         "pieces": [{ "sx": 401, "sy": 826, "w": 14, "h": 13, "x": 0, "y": -5 }]
       },
       "Amphibian/Fierce": {
-        "fits": ["wide", "narrow", "eel"],
+        "fits": ["wide", "narrow"],
         "joints": {
           "horn": { "at": [10, 2], "type": "amphibian", "chance": 0.3 },
           "crest": { "at": [1, 0], "type": "amphibian", "chance": 0.3 }
@@ -1981,7 +1981,7 @@
         "pieces": [{ "sx": 476, "sy": 826, "w": 14, "h": 13, "x": 0, "y": -5 }]
       },
       "Amphibian/Frog": {
-        "fits": ["wide", "narrow", "eel"],
+        "fits": ["wide", "narrow"],
         "joints": {
           "horn": { "at": [10, 2], "type": "amphibian", "chance": 0.3 },
           "crest": { "at": [1, 0], "type": "amphibian", "chance": 0.3 }
@@ -1989,7 +1989,7 @@
         "pieces": [{ "sx": 416, "sy": 826, "w": 14, "h": 13, "x": 0, "y": -5 }]
       },
       "Amphibian/Ikustega": {
-        "fits": ["wide", "narrow", "eel"],
+        "fits": ["wide", "narrow"],
         "joints": {
           "horn": { "at": [10, 2], "type": "amphibian", "chance": 0.3 },
           "crest": { "at": [1, 0], "type": "amphibian", "chance": 0.3 }
@@ -1997,7 +1997,7 @@
         "pieces": [{ "sx": 446, "sy": 826, "w": 14, "h": 13, "x": 0, "y": -5 }]
       },
       "Amphibian/Tusking": {
-        "fits": ["wide", "narrow", "eel"],
+        "fits": ["wide", "narrow"],
         "joints": {
           "horn": { "at": [10, 2], "type": "amphibian", "chance": 0.3 },
           "crest": { "at": [1, 0], "type": "amphibian", "chance": 0.3 }
