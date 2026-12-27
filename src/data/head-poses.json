@@ -709,9 +709,9 @@
     },
     {
       "slot": "horn",
-      "part": "Reptile/Dual",
+      "part": "Reptile/Forehead",
       "heads": ["Reptile/Tyrasaurus"],
-      "poses": ["bite3"],
+      "poses": ["normal", "dash", "swallow"],
       "by": [0, 1]
     },
     {
@@ -746,7 +746,7 @@
       "slot": "horn",
       "part": "Reptile/Spiraled",
       "heads": ["Reptile/Tyrasaurus"],
-      "poses": ["bite1", "bite2", "bite3", "chew", "hurt"],
+      "poses": ["bite1", "bite3", "chew", "hurt"],
       "by": [0, 2]
     },
     {
@@ -799,7 +799,14 @@
     {
       "slot": "crest",
       "part": "Reptile/Ptenodons Crest",
-      "heads": ["Reptile/Tyrasaurus", "Bird/Phamcys", "Bird/Longtailed birds", "Bird/Phonocos"],
+      "heads": ["Reptile/Tyrasaurus", "Bird/Longtailed birds", "Bird/Phonocos"],
+      "by": [0, -1]
+    },
+    {
+      "slot": "crest",
+      "part": "Reptile/Ptenodons Crest",
+      "heads": ["Bird/Phamcys"],
+      "poses": ["normal", "dash", "bite2", "bite3", "chew", "swallow", "hurt"],
       "by": [0, -1]
     }
   ]
