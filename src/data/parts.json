@@ -1972,17 +1972,9 @@
       "Reptile/Elephant": {
         "fits": ["wide", "narrow", "human"],
         "pieces": [
-          { "sx": 266, "sy": 738, "w": 13, "h": 14, "x": 8, "y": -12 },
+          { "sx": 266, "sy": 738, "w": 13, "h": 14, "x": 10, "y": -14 },
           { "sx": 425, "sy": 279, "w": 16, "h": 16, "x": 0, "y": -8 }
         ]
-      },
-      "Reptile/Longtailed birds": {
-        "fits": ["wide", "narrow", "human"],
-        "joints": {
-          "horn": { "at": [13, 2], "type": "reptile", "chance": 0.3 },
-          "crest": { "at": [4, 0], "type": "reptile", "chance": 0.3 }
-        },
-        "pieces": [{ "sx": 491, "sy": 826, "w": 14, "h": 13, "x": 0, "y": -5 }]
       },
       "Reptile/Omosaurus": {
         "fits": ["wide", "narrow", "human"],
@@ -1991,38 +1983,6 @@
           "crest": { "at": [4, -1], "type": "reptile", "chance": 0.3 }
         },
         "pieces": [{ "sx": 224, "sy": 738, "w": 13, "h": 14, "x": 0, "y": -6 }]
-      },
-      "Reptile/Phamcys": {
-        "fits": ["wide", "narrow", "human"],
-        "joints": {
-          "horn": { "at": [13, 2], "type": "reptile", "chance": 0.3 },
-          "crest": { "at": [4, 0], "type": "reptile", "chance": 0.3 }
-        },
-        "pieces": [{ "sx": 15, "sy": 723, "w": 14, "h": 14, "x": 0, "y": -6 }]
-      },
-      "Reptile/Phonocos": {
-        "fits": ["wide", "narrow", "human"],
-        "joints": {
-          "horn": { "at": [13, 2], "type": "reptile", "chance": 0.3 },
-          "crest": { "at": [4, 0], "type": "reptile", "chance": 0.3 }
-        },
-        "pieces": [{ "sx": 30, "sy": 723, "w": 14, "h": 14, "x": 0, "y": -6 }]
-      },
-      "Reptile/Pitsaurus": {
-        "fits": ["wide", "narrow", "human"],
-        "joints": {
-          "horn": { "at": [13, 2], "type": "reptile", "chance": 0.3 },
-          "crest": { "at": [4, 0], "type": "reptile", "chance": 0.3 }
-        },
-        "pieces": [{ "sx": 151, "sy": 922, "w": 13, "h": 12, "x": 0, "y": -4 }]
-      },
-      "Reptile/Ptenodons": {
-        "fits": ["wide", "narrow", "human"],
-        "joints": {
-          "horn": { "at": [13, 2], "type": "reptile", "chance": 0.3 },
-          "crest": { "at": [4, 0], "type": "reptile", "chance": 0.3 }
-        },
-        "pieces": [{ "sx": 89, "sy": 854, "w": 13, "h": 13, "x": 0, "y": -5 }]
       },
       "Reptile/Toracodons": {
         "fits": ["wide", "narrow", "human"],
@@ -2063,6 +2023,46 @@
           "crest": { "at": [4, 0], "type": "gargoyle" }
         },
         "pieces": [{ "sx": 75, "sy": 723, "w": 14, "h": 14, "x": 0, "y": -6 }]
+      },
+      "Bird/Longtailed birds": {
+        "fits": ["wide", "narrow", "human"],
+        "joints": {
+          "horn": { "at": [13, 2], "type": "reptile", "chance": 0.3 },
+          "crest": { "at": [4, 0], "type": "reptile", "chance": 0.3 }
+        },
+        "pieces": [{ "sx": 491, "sy": 826, "w": 14, "h": 13, "x": 0, "y": -5 }]
+      },
+      "Bird/Phamcys": {
+        "fits": ["wide", "narrow", "human"],
+        "joints": {
+          "horn": { "at": [13, 2], "type": "reptile", "chance": 0.3 },
+          "crest": { "at": [4, 0], "type": "reptile", "chance": 0.3 }
+        },
+        "pieces": [{ "sx": 15, "sy": 723, "w": 14, "h": 14, "x": 0, "y": -6 }]
+      },
+      "Bird/Phonocos": {
+        "fits": ["wide", "narrow", "human"],
+        "joints": {
+          "horn": { "at": [13, 2], "type": "reptile", "chance": 0.3 },
+          "crest": { "at": [4, 0], "type": "reptile", "chance": 0.3 }
+        },
+        "pieces": [{ "sx": 30, "sy": 723, "w": 14, "h": 14, "x": 0, "y": -6 }]
+      },
+      "Bird/Pitsaurus": {
+        "fits": ["wide", "narrow", "human"],
+        "joints": {
+          "horn": { "at": [13, 2], "type": "reptile", "chance": 0.3 },
+          "crest": { "at": [4, 0], "type": "reptile", "chance": 0.3 }
+        },
+        "pieces": [{ "sx": 151, "sy": 922, "w": 13, "h": 12, "x": 0, "y": -4 }]
+      },
+      "Bird/Ptenodons": {
+        "fits": ["wide", "narrow", "human"],
+        "joints": {
+          "horn": { "at": [13, 2], "type": "reptile", "chance": 0.3 },
+          "crest": { "at": [4, 0], "type": "reptile", "chance": 0.3 }
+        },
+        "pieces": [{ "sx": 89, "sy": 854, "w": 13, "h": 13, "x": 0, "y": -5 }]
       },
       "Mammal/Cat": {
         "fits": ["wide", "narrow", "human"],
