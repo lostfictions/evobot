@@ -1831,21 +1831,21 @@
         "fits": ["human small"],
         "pieces": [
           { "sx": 501, "sy": 935, "w": 9, "h": 12, "x": -1, "y": 2 },
-          { "sx": 191, "sy": 1050, "w": 13, "h": 8, "x": 8, "y": 5 }
+          { "sx": 191, "sy": 1050, "w": 13, "h": 8, "x": 8, "y": 5, "unpaletted": true }
         ]
       },
       "Primate/Human 2 small club": {
         "fits": ["human small"],
         "pieces": [
           { "sx": 447, "sy": 753, "w": 12, "h": 14, "x": -5, "y": 2 },
-          { "sx": 56, "sy": 1059, "w": 26, "h": 7, "x": -6, "y": 9 }
+          { "sx": 56, "sy": 1059, "w": 26, "h": 7, "x": -6, "y": 9, "unpaletted": true }
         ]
       },
       "Primate/Human 3 small axe": {
         "fits": ["human small"],
         "pieces": [
           { "sx": 447, "sy": 753, "w": 12, "h": 14, "x": -5, "y": 2 },
-          { "sx": 176, "sy": 663, "w": 25, "h": 14, "x": -6, "y": 7 }
+          { "sx": 176, "sy": 663, "w": 25, "h": 14, "x": -6, "y": 7, "unpaletted": true }
         ]
       },
       "Reptile (two legs)/Armor large": {
@@ -1871,24 +1871,24 @@
       "Primate/Human 1 large bone": {
         "fits": ["human large"],
         "pieces": [
-          { "sx": 191, "sy": 1050, "w": 13, "h": 8, "x": 8, "y": 5 },
+          { "sx": 191, "sy": 1050, "w": 13, "h": 8, "x": 8, "y": 5, "unpaletted": true },
           { "sx": 323, "sy": 631, "w": 11, "h": 15, "x": -3, "y": 0 }
         ]
       },
       "Primate/Human 2 large club": {
         "fits": ["human large"],
         "pieces": [
-          { "sx": 206, "sy": 1059, "w": 15, "h": 7, "x": 5, "y": 9 },
+          { "sx": 206, "sy": 1059, "w": 15, "h": 7, "x": 5, "y": 9, "unpaletted": true },
           { "sx": 254, "sy": 615, "w": 13, "h": 15, "x": -5, "y": 1 },
-          { "sx": 318, "sy": 1067, "w": 11, "h": 5, "x": -6, "y": 11 }
+          { "sx": 318, "sy": 1067, "w": 11, "h": 5, "x": -6, "y": 11, "unpaletted": true }
         ]
       },
       "Primate/Human 3 large axe": {
         "fits": ["human large"],
         "pieces": [
-          { "sx": 60, "sy": 723, "w": 14, "h": 14, "x": 5, "y": 7 },
+          { "sx": 60, "sy": 723, "w": 14, "h": 14, "x": 5, "y": 7, "unpaletted": true },
           { "sx": 254, "sy": 615, "w": 13, "h": 15, "x": -5, "y": 1 },
-          { "sx": 330, "sy": 1067, "w": 11, "h": 5, "x": -6, "y": 11 }
+          { "sx": 330, "sy": 1067, "w": 11, "h": 5, "x": -6, "y": 11, "unpaletted": true }
         ]
       }
     },

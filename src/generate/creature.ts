@@ -43,8 +43,10 @@ const pieceSchema = z.strictObject({
   y: z.int(),
   /** some stuff like human tools have to go behind instead of in front */
   back: z.literal(true).optional(),
+  /** tools also keep the colours in the sheet instead of being recoloured */
+  unpaletted: z.literal(true).optional(),
 });
-type Piece = z.infer<typeof pieceSchema>;
+export type Piece = z.infer<typeof pieceSchema>;
 
 const partsSchema = z.strictObject({
   sheetColours: colourSchema,
