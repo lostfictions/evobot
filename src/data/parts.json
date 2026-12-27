@@ -1929,7 +1929,7 @@
     },
     "head": {
       "Fish/Eel": {
-        "fits": ["wide"],
+        "fits": ["wide", "narrow", "human"],
         "pieces": [{ "sx": 118, "sy": 1008, "w": 13, "h": 10, "x": 0, "y": -5 }]
       },
       "Fish/Final Ocean 1": {
@@ -1968,7 +1968,7 @@
         "pieces": [{ "sx": 104, "sy": 896, "w": 16, "h": 12, "x": 0, "y": -5 }]
       },
       "Fish/Zinichthy": {
-        "fits": ["wide"],
+        "fits": ["wide", "narrow", "human"],
         "joints": { "horn": { "at": [19, 3], "type": "fish", "chance": 0.3 } },
         "pieces": [{ "sx": 401, "sy": 826, "w": 14, "h": 13, "x": 0, "y": -5 }]
       },
