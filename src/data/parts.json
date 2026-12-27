@@ -1964,7 +1964,7 @@
       },
       "Fish/Swordfish": {
         "fits": ["wide"],
-        "joints": { "horn": { "at": [19, 3], "type": "fish", "chance": 0.3 } },
+        "joints": { "horn": { "at": [19, 3], "type": "swordfish" } },
         "pieces": [{ "sx": 104, "sy": 896, "w": 16, "h": 12, "x": 0, "y": -5 }]
       },
       "Fish/Zinichthy": {
@@ -2212,7 +2212,7 @@
         "pieces": [{ "sx": 422, "sy": 1067, "w": 16, "h": 4, "x": -8, "y": -4 }]
       },
       "Fish/Swordfish": {
-        "fits": ["fish"],
+        "fits": ["fish", "swordfish"],
         "pieces": [{ "sx": 15, "sy": 1074, "w": 12, "h": 3, "x": -8, "y": -3 }]
       },
       "Amphibian/Big": {
