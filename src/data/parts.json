@@ -519,6 +519,15 @@
         "head": { "at": [7, -10], "type": "wide" }
       },
       "order": ["horn", "crest", "head", "crest", "body"]
+    },
+    "ray": {
+      "weight": 3,
+      "habitat": "water",
+      "joints": {
+        "body": { "at": [0, 0], "type": "ray" },
+        "head": { "at": [7, -8], "type": "wide" }
+      },
+      "order": ["horn", "crest", "head", "crest", "body"]
     }
   },
   "parts": {
@@ -926,6 +935,15 @@
           { "sx": 17, "sy": 826, "w": 16, "h": 13, "x": -8, "y": -15 },
           { "sx": 83, "sy": 1067, "w": 11, "h": 6, "x": -2, "y": -6 },
           { "sx": 489, "sy": 961, "w": 15, "h": 11, "x": -23, "y": -13 }
+        ]
+      },
+      "Fish/Ray": {
+        "fits": ["ray"],
+        "pieces": [
+          { "sx": 137, "sy": 1067, "w": 8, "h": 6, "x": 0, "y": -11 },
+          { "sx": 456, "sy": 1067, "w": 14, "h": 4, "x": 0, "y": -5 },
+          { "sx": 489, "sy": 1067, "w": 5, "h": 4, "x": -5, "y": -5 },
+          { "sx": 491, "sy": 1040, "w": 16, "h": 8, "x": -16, "y": -8 }
         ]
       },
       "Reptile/Elephant": {
@@ -1939,6 +1957,10 @@
         "fits": ["wide", "eel"],
         "joints": { "horn": { "at": [19, 3], "type": "fish", "chance": 0.3 } },
         "pieces": [{ "sx": 371, "sy": 826, "w": 14, "h": 13, "x": 0, "y": -5 }]
+      },
+      "Fish/Ray": {
+        "fits": ["wide", "narrow", "human", "eel"],
+        "pieces": [{ "sx": 231, "sy": 1050, "w": 12, "h": 8, "x": 0, "y": -3 }]
       },
       "Fish/Swordfish": {
         "fits": ["wide", "eel"],
