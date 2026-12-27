@@ -296,7 +296,7 @@
       "habitat": "land",
       "joints": {
         "body": { "at": [0, 0], "type": "mammal large" },
-        "legs": { "at": [-1, -16], "type": "mammal large" },
+        "legs": { "at": [1, -16], "type": "mammal large" },
         "tail": { "at": [-11, -16], "type": "quadruped" },
         "wings": { "at": [-5, -42], "type": "large", "chance": 0.22 },
         "head": { "at": [10, -16], "type": "wide" }
@@ -309,7 +309,7 @@
       "joints": {
         "body": { "at": [0, 0], "type": "mammal large necked" },
         "neck": { "at": [3, -16], "type": "mammal large" },
-        "legs": { "at": [-1, -16], "type": "mammal large" },
+        "legs": { "at": [1, -16], "type": "mammal large" },
         "tail": { "at": [-11, -16], "type": "quadruped" },
         "wings": { "at": [-5, -42], "type": "large", "chance": 0.22 },
         "head": { "at": [12, -32], "type": "narrow" }
@@ -1468,36 +1468,36 @@
       "Mammal/Cat large": {
         "fits": ["reptile large", "reptile large necked", "mammal large"],
         "pieces": [
-          { "sx": 493, "sy": 398, "w": 14, "h": 16, "x": -14, "y": 0 },
-          { "sx": 357, "sy": 279, "w": 16, "h": 16, "x": 0, "y": 0 }
+          { "sx": 493, "sy": 398, "w": 14, "h": 16, "x": -16, "y": 0 },
+          { "sx": 357, "sy": 279, "w": 16, "h": 16, "x": -2, "y": 0 }
         ]
       },
       "Mammal/Horse large": {
         "fits": ["reptile large", "reptile large necked", "mammal large"],
         "pieces": [
-          { "sx": 45, "sy": 415, "w": 14, "h": 16, "x": -14, "y": 0 },
-          { "sx": 80, "sy": 381, "w": 15, "h": 16, "x": 0, "y": 0 }
+          { "sx": 45, "sy": 415, "w": 14, "h": 16, "x": -16, "y": 0 },
+          { "sx": 80, "sy": 381, "w": 15, "h": 16, "x": -2, "y": 0 }
         ]
       },
       "Mammal/Rabbit large": {
         "fits": ["reptile large", "reptile large necked", "mammal large"],
         "pieces": [
-          { "sx": 15, "sy": 415, "w": 14, "h": 16, "x": -14, "y": 0 },
-          { "sx": 374, "sy": 279, "w": 16, "h": 16, "x": 0, "y": 0 }
+          { "sx": 15, "sy": 415, "w": 14, "h": 16, "x": -16, "y": 0 },
+          { "sx": 374, "sy": 279, "w": 16, "h": 16, "x": -2, "y": 0 }
         ]
       },
       "Mammal/Ramothecus large": {
         "fits": ["reptile large", "reptile large necked", "mammal large"],
         "pieces": [
-          { "sx": 90, "sy": 415, "w": 14, "h": 16, "x": -14, "y": 0 },
-          { "sx": 391, "sy": 279, "w": 16, "h": 16, "x": 0, "y": 0 }
+          { "sx": 90, "sy": 415, "w": 14, "h": 16, "x": -16, "y": 0 },
+          { "sx": 391, "sy": 279, "w": 16, "h": 16, "x": -2, "y": 0 }
         ]
       },
       "Mammal/Rhinoceros large": {
         "fits": ["reptile large", "reptile large necked", "mammal large"],
         "pieces": [
-          { "sx": 75, "sy": 415, "w": 14, "h": 16, "x": -14, "y": 0 },
-          { "sx": 96, "sy": 381, "w": 15, "h": 16, "x": 0, "y": 0 }
+          { "sx": 75, "sy": 415, "w": 14, "h": 16, "x": -16, "y": 0 },
+          { "sx": 96, "sy": 381, "w": 15, "h": 16, "x": -2, "y": 0 }
         ]
       },
       "Reptile/Armor (rearing up) large": {
