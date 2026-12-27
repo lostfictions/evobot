@@ -88,7 +88,7 @@
         "head": { "at": [4, -9], "type": "wide" },
         "fin": { "at": [0, -10], "type": "fish small", "chance": 0.4 }
       },
-      "order": ["horn", "crest", "head", "crest", "tail", "fin", "legs", "body"]
+      "order": ["head", "tail", "fin", "legs", "body"]
     },
     "fish small land": {
       "weight": 2,
@@ -100,7 +100,7 @@
         "head": { "at": [4, -9], "type": "wide" },
         "fin": { "at": [0, -10], "type": "fish small", "chance": 0.4 }
       },
-      "order": ["horn", "crest", "head", "crest", "tail", "fin", "legs", "body"]
+      "order": ["head", "tail", "fin", "legs", "body"]
     },
     "amphibian small": {
       "weight": 5,
@@ -112,7 +112,7 @@
         "head": { "at": [6, -11], "type": "wide" },
         "fin": { "at": [0, -14], "type": "amphibian small", "chance": 0.4 }
       },
-      "order": ["horn", "crest", "head", "crest", "tail", "fin", "legs", "body"]
+      "order": ["head", "tail", "fin", "legs", "body"]
     },
     "reptile small": {
       "weight": 5,
@@ -124,7 +124,7 @@
         "head": { "at": [7, -14], "type": "wide" },
         "fin": { "at": [-4, -12], "type": "reptile small", "chance": 0.4, "unless": "wings" }
       },
-      "order": ["horn", "crest", "head", "crest", "tail", "fin", "legs", "body"]
+      "order": ["head", "tail", "fin", "legs", "body"]
     },
     "reptile small necked": {
       "weight": 3,
@@ -137,7 +137,7 @@
         "head": { "at": [3, -30], "type": "narrow" },
         "fin": { "at": [-6, -10], "type": "reptile small necked", "chance": 0.4, "unless": "wings" }
       },
-      "order": ["horn", "crest", "head", "crest", "tail", "fin", "neck", "legs", "body"]
+      "order": ["head", "tail", "fin", "neck", "legs", "body"]
     },
     "mammal small": {
       "weight": 6,
@@ -148,7 +148,7 @@
         "tail": { "at": [-6, -13], "type": "quadruped" },
         "head": { "at": [5, -14], "type": "wide" }
       },
-      "order": ["horn", "crest", "head", "crest", "tail", "legs", "body"]
+      "order": ["head", "tail", "legs", "body"]
     },
     "mammal small necked": {
       "weight": 3,
@@ -160,7 +160,7 @@
         "tail": { "at": [-6, -13], "type": "quadruped" },
         "head": { "at": [7, -21], "type": "narrow" }
       },
-      "order": ["horn", "crest", "head", "crest", "tail", "neck", "legs", "body"]
+      "order": ["head", "tail", "neck", "legs", "body"]
     },
     "rearing small": {
       "weight": 3,
@@ -173,7 +173,7 @@
         "head": { "at": [3, -30], "type": "narrow" },
         "fin": { "at": [-6, -10], "type": "rearing small", "chance": 0.4, "unless": "wings" }
       },
-      "order": ["horn", "crest", "head", "crest", "tail", "fin", "neck", "legs", "body"]
+      "order": ["head", "tail", "fin", "neck", "legs", "body"]
     },
     "biped small": {
       "weight": 8,
@@ -186,7 +186,7 @@
         "head": { "at": [-2, -28], "type": "narrow" },
         "fin": { "at": [-10, -12], "type": "biped small", "chance": 0.4, "unless": "wings" }
       },
-      "order": ["wings", "arms", "horn", "crest", "head", "crest", "tail", "fin", "body", "legs"]
+      "order": ["wings", "arms", "head", "tail", "fin", "body", "legs"]
     },
     "biped small necked": {
       "weight": 4,
@@ -200,19 +200,7 @@
         "head": { "at": [-2, -36], "type": "narrow" },
         "fin": { "at": [-10, -12], "type": "biped small", "chance": 0.4, "unless": "wings" }
       },
-      "order": [
-        "wings",
-        "arms",
-        "horn",
-        "crest",
-        "head",
-        "crest",
-        "tail",
-        "fin",
-        "neck",
-        "body",
-        "legs"
-      ]
+      "order": ["wings", "arms", "head", "tail", "fin", "neck", "body", "legs"]
     },
     "ape small": {
       "weight": 2,
@@ -225,7 +213,7 @@
         "arms": { "at": [0, -24], "type": "human small" },
         "head": { "at": [-5, -29], "type": "human" }
       },
-      "order": ["horn", "arms", "crest", "head", "crest", "tail", "legs", "body", "wings"]
+      "order": ["arms", "head", "tail", "legs", "body", "wings"]
     },
     "human small": {
       "weight": 2,
@@ -238,7 +226,7 @@
         "arms": { "at": [0, -24], "type": "human small" },
         "head": { "at": [-5, -29], "type": "human" }
       },
-      "order": ["horn", "arms", "crest", "head", "crest", "tail", "legs", "body", "wings"]
+      "order": ["arms", "head", "tail", "legs", "body", "wings"]
     },
     "fish large": {
       "weight": 5,
@@ -250,7 +238,7 @@
         "head": { "at": [7, -12], "type": "wide" },
         "fin": { "at": [0, -14], "type": "fish large", "chance": 0.4 }
       },
-      "order": ["horn", "crest", "head", "crest", "tail", "fin", "legs", "body"]
+      "order": ["head", "tail", "fin", "legs", "body"]
     },
     "fish large land": {
       "weight": 2,
@@ -262,7 +250,7 @@
         "head": { "at": [7, -12], "type": "wide" },
         "fin": { "at": [0, -14], "type": "fish large", "chance": 0.4 }
       },
-      "order": ["horn", "crest", "head", "crest", "tail", "fin", "legs", "body"]
+      "order": ["head", "tail", "fin", "legs", "body"]
     },
     "amphibian large": {
       "weight": 5,
@@ -274,7 +262,7 @@
         "head": { "at": [9, -11], "type": "wide" },
         "fin": { "at": [-5, -13], "type": "amphibian large", "chance": 0.4 }
       },
-      "order": ["horn", "crest", "head", "crest", "tail", "fin", "legs", "body"]
+      "order": ["head", "tail", "fin", "legs", "body"]
     },
     "reptile large": {
       "weight": 5,
@@ -287,7 +275,7 @@
         "head": { "at": [11, -19], "type": "wide" },
         "fin": { "at": [-7, -20], "type": "reptile large", "chance": 0.4, "unless": "wings" }
       },
-      "order": ["wings", "horn", "crest", "head", "crest", "tail", "fin", "body", "legs", "body"]
+      "order": ["wings", "head", "tail", "fin", "body", "legs"]
     },
     "reptile large necked": {
       "weight": 3,
@@ -301,20 +289,7 @@
         "head": { "at": [5, -48], "type": "narrow" },
         "fin": { "at": [-8, -20], "type": "reptile large necked", "chance": 0.4, "unless": "wings" }
       },
-      "order": [
-        "wings",
-        "horn",
-        "crest",
-        "head",
-        "crest",
-        "tail",
-        "fin",
-        "body",
-        "neck",
-        "legs",
-        "body",
-        "neck"
-      ]
+      "order": ["wings", "head", "tail", "fin", "body", "neck", "legs"]
     },
     "mammal large": {
       "weight": 6,
@@ -326,7 +301,7 @@
         "wings": { "at": [-5, -42], "type": "large", "chance": 0.22 },
         "head": { "at": [10, -16], "type": "wide" }
       },
-      "order": ["wings", "horn", "crest", "head", "crest", "tail", "legs", "body"]
+      "order": ["wings", "head", "tail", "legs", "body"]
     },
     "mammal large necked": {
       "weight": 3,
@@ -339,7 +314,7 @@
         "wings": { "at": [-5, -42], "type": "large", "chance": 0.22 },
         "head": { "at": [12, -32], "type": "narrow" }
       },
-      "order": ["wings", "horn", "crest", "head", "crest", "tail", "neck", "legs", "body"]
+      "order": ["wings", "head", "tail", "neck", "legs", "body"]
     },
     "rearing large": {
       "weight": 3,
@@ -353,20 +328,7 @@
         "head": { "at": [5, -48], "type": "narrow" },
         "fin": { "at": [-8, -20], "type": "rearing large", "chance": 0.4, "unless": "wings" }
       },
-      "order": [
-        "wings",
-        "horn",
-        "crest",
-        "head",
-        "crest",
-        "tail",
-        "fin",
-        "body",
-        "neck",
-        "legs",
-        "body",
-        "neck"
-      ]
+      "order": ["wings", "head", "tail", "fin", "body", "neck", "legs"]
     },
     "biped large": {
       "weight": 8,
@@ -379,19 +341,7 @@
         "head": { "at": [-2, -38], "type": "narrow" },
         "fin": { "at": [-9, -10], "type": "biped large", "chance": 0.4, "unless": "wings" }
       },
-      "order": [
-        "wings",
-        "arms",
-        "horn",
-        "crest",
-        "head",
-        "crest",
-        "tail",
-        "fin",
-        "body",
-        "legs",
-        "body"
-      ]
+      "order": ["wings", "arms", "head", "tail", "fin", "body", "legs"]
     },
     "gargoyle": {
       "weight": 1,
@@ -402,7 +352,7 @@
         "wings": { "at": [-14, -48], "type": "large" },
         "head": { "at": [-2, -38], "type": "narrow" }
       },
-      "order": ["wings", "horn", "crest", "head", "crest", "tail", "body", "legs"]
+      "order": ["wings", "head", "tail", "body", "legs"]
     },
     "biped large necked": {
       "weight": 4,
@@ -416,19 +366,7 @@
         "head": { "at": [1, -53], "type": "narrow" },
         "fin": { "at": [-9, -10], "type": "biped large", "chance": 0.4, "unless": "wings" }
       },
-      "order": [
-        "wings",
-        "arms",
-        "horn",
-        "crest",
-        "head",
-        "crest",
-        "tail",
-        "fin",
-        "neck",
-        "legs",
-        "body"
-      ]
+      "order": ["wings", "arms", "head", "tail", "fin", "neck", "legs", "body"]
     },
     "dragon": {
       "weight": 1,
@@ -441,7 +379,7 @@
         "head": { "at": [1, -53], "type": "narrow" },
         "fin": { "at": [-9, -10], "type": "dragon", "chance": 0.4 }
       },
-      "order": ["wings", "horn", "crest", "head", "crest", "tail", "fin", "neck", "body", "legs"]
+      "order": ["wings", "head", "tail", "fin", "neck", "body", "legs"]
     },
     "ape large": {
       "weight": 2,
@@ -454,7 +392,7 @@
         "arms": { "at": [0, -30], "type": "human large" },
         "head": { "at": [-4, -37], "type": "human" }
       },
-      "order": ["horn", "arms", "crest", "head", "crest", "tail", "legs", "body", "wings"]
+      "order": ["arms", "head", "tail", "legs", "body", "wings"]
     },
     "human large": {
       "weight": 2,
@@ -467,7 +405,7 @@
         "arms": { "at": [0, -30], "type": "human large" },
         "head": { "at": [-4, -37], "type": "human" }
       },
-      "order": ["horn", "arms", "crest", "head", "crest", "tail", "legs", "body", "wings"]
+      "order": ["arms", "head", "tail", "legs", "body", "wings"]
     },
     "mammal small bodiless": {
       "weight": 1,
@@ -477,7 +415,7 @@
         "tail": { "at": [-6, -13], "type": "quadruped" },
         "head": { "at": [5, -14], "type": "wide" }
       },
-      "order": ["horn", "crest", "head", "crest", "tail", "legs"]
+      "order": ["head", "tail", "legs"]
     },
     "mammal small necked bodiless": {
       "weight": 1,
@@ -488,7 +426,7 @@
         "tail": { "at": [-6, -13], "type": "quadruped" },
         "head": { "at": [7, -21], "type": "narrow" }
       },
-      "order": ["horn", "crest", "head", "crest", "tail", "neck", "legs"]
+      "order": ["head", "tail", "neck", "legs"]
     },
     "elephant": {
       "weight": 4,
@@ -499,7 +437,7 @@
         "tail": { "at": [-8, -12], "type": "elephant" },
         "head": { "at": [7, -14], "type": "wide" }
       },
-      "order": ["horn", "crest", "head", "crest", "tail", "legs", "body"]
+      "order": ["head", "tail", "legs", "body"]
     },
     "eel": {
       "weight": 3,
@@ -509,7 +447,7 @@
         "legs": { "at": [0, -9], "type": "eel" },
         "head": { "at": [7, -12], "type": "wide" }
       },
-      "order": ["horn", "crest", "head", "crest", "legs", "body"]
+      "order": ["head", "legs", "body"]
     },
     "mermaid": {
       "weight": 3,
@@ -518,7 +456,7 @@
         "body": { "at": [0, 0], "type": "mermaid" },
         "head": { "at": [7, -10], "type": "wide" }
       },
-      "order": ["horn", "crest", "head", "crest", "body"]
+      "order": ["head", "body"]
     },
     "ray": {
       "weight": 3,
@@ -527,7 +465,7 @@
         "body": { "at": [0, 0], "type": "ray" },
         "head": { "at": [7, -8], "type": "wide" }
       },
-      "order": ["horn", "crest", "head", "crest", "body"]
+      "order": ["head", "body"]
     }
   },
   "parts": {

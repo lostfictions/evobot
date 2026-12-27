@@ -3,6 +3,7 @@ import { z } from "zod";
 import { randomBag, randomByWeight, randomInArray } from "../util/index.ts";
 import { visitPixels } from "./sprites.ts";
 
+import headPosesJson from "../data/head-poses.json" with { type: "json" };
 import partsJson from "../data/parts.json" with { type: "json" };
 
 type Point = [x: number, y: number];
@@ -21,13 +22,28 @@ const SLOTS = [
 ] as const;
 type Slot = (typeof SLOTS)[number];
 
+const POSES = [
+  "normal",
+  "dash",
+  "bite1",
+  "bite2",
+  "bite3",
+  "chew",
+  "swallow",
+  "hurt",
+  "jump",
+] as const;
+type Pose = (typeof POSES)[number];
+
 const slotSchema = z.enum(SLOTS);
+const poseSchema = z.enum(POSES);
+const pointSchema = z.tuple([z.int(), z.int()]);
 const colourSchema = z.string().regex(/^#[0-9a-f]{6}( #[0-9a-f]{6}){11}$/);
 
 const jointsSchema = z.partialRecord(
   slotSchema,
   z.strictObject({
-    at: z.tuple([z.int(), z.int()]),
+    at: pointSchema,
     type: z.string(),
     chance: z.number().min(0).max(1).default(1),
     unless: slotSchema.optional(),
@@ -41,7 +57,7 @@ const pieceSchema = z.strictObject({
   h: z.int(),
   x: z.int(),
   y: z.int(),
-  /** some stuff like human tools have to go behind instead of in front */
+  /** horns/crests: true if they paint behind the head. other stuff: true if it paints last */
   back: z.literal(true).optional(),
   /** tools also keep the colours in the sheet instead of being recoloured */
   unpaletted: z.literal(true).optional(),
@@ -57,7 +73,8 @@ const partsSchema = z.strictObject({
       weight: z.int().positive(),
       habitat: z.enum(["land", "water"]),
       joints: jointsSchema,
-      order: z.array(slotSchema),
+      /** no need to order horns and crests, they're always either before or after head */
+      order: z.array(slotSchema.exclude(["horn", "crest"])),
     }),
   ),
   parts: z.record(
@@ -75,12 +92,34 @@ const partsSchema = z.strictObject({
 
 const { sheetColours, palettes, frames, parts } = partsSchema.parse(partsJson);
 
+const headPosesSchema = z.strictObject({
+  weights: z.record(poseSchema, z.int().nonnegative()),
+  /** normal pose is in parts.json and not head-poses.json */
+  parts: z.partialRecord(
+    slotSchema,
+    z.record(z.string(), z.partialRecord(poseSchema, z.array(pieceSchema).min(1))),
+  ),
+  /** offsets for weird heads */
+  nudges: z.array(
+    z.strictObject({
+      slot: slotSchema,
+      part: z.string(),
+      heads: z.array(z.string()).min(1),
+      poses: z.array(poseSchema).optional(),
+      by: pointSchema,
+    }),
+  ),
+});
+
+const headPoses = headPosesSchema.parse(headPosesJson);
+
 const frameWeights = Object.fromEntries(
   Object.entries(frames).map(([name, frame]) => [name, frame.weight]),
 );
 
 export function makeCreature() {
   const frame = frames[randomByWeight(frameWeights)]!;
+  const pose = randomByWeight(headPoses.weights);
 
   const joints = { ...frame.joints };
   const placed: Partial<Record<Slot, { name: string; pieces: Piece[] }>> = {};
@@ -99,9 +138,17 @@ export function makeCreature() {
     for (const [name, part] of candidates) {
       const at = slot === "tail" ? fitTail(torso, part.pieces, joint.at) : joint.at;
       if (!at) continue;
+
+      // human heads don't turn in these bites, so their horns stay in place
+      const isStill =
+        placed.head?.name.startsWith("Primate/Human") && (pose === "bite2" || pose === "bite3");
+      const partPose = isStill ? "normal" : pose;
+
+      const pieces = headPoses.parts[slot]?.[name]?.[partPose] ?? part.pieces;
+      const [nudgeX, nudgeY] = findNudge(slot, name, partPose, placed.head?.name);
       placed[slot] = {
         name,
-        pieces: part.pieces.map((p) => ({ ...p, x: p.x + at[0], y: p.y + at[1] })),
+        pieces: pieces.map((p) => ({ ...p, x: p.x + at[0] + nudgeX, y: p.y + at[1] + nudgeY })),
       };
       for (const child of SLOTS) {
         const next = part.joints[child];
@@ -111,16 +158,34 @@ export function makeCreature() {
     }
   }
 
+  const front = (slot: Slot) => piecesOf(slot).filter((p) => !p.back);
+  const back = (slot: Slot) => piecesOf(slot).filter((p) => p.back);
+
+  const pieces: Piece[] = [];
+  for (const slot of frame.order) {
+    if (slot === "head") {
+      pieces.push(...front("horn"), ...front("crest"), ...front("head"));
+      pieces.push(...back("horn"), ...back("crest"));
+    } else {
+      pieces.push(...front(slot));
+    }
+  }
+  pieces.push(...frame.order.flatMap(back));
+
   const palette = randomInArray(palettes).split(" ");
   return {
     habitat: frame.habitat,
-    pieces: frame.order.flatMap((slot, i) => {
-      const twice = frame.order.indexOf(slot) !== frame.order.lastIndexOf(slot);
-      const isBack = frame.order.indexOf(slot) !== i;
-      return piecesOf(slot).filter((p) => !twice || (p.back ?? false) === isBack);
-    }),
+    pieces,
     colours: new Map(sheetColours.split(" ").map((colour, i) => [colour, palette[i] ?? colour])),
   };
+}
+
+function findNudge(slot: Slot, part: string, pose: Pose, head = ""): Point {
+  for (const nudge of headPoses.nudges) {
+    if (nudge.slot !== slot || nudge.part !== part || !nudge.heads.includes(head)) continue;
+    if (!nudge.poses || nudge.poses.includes(pose)) return nudge.by;
+  }
+  return [0, 0];
 }
 
 // how far the tail is allowed to slide from the joint
