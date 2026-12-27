@@ -75,7 +75,8 @@
     "#007339 #adced6 #638c7b #4a5231 #002910 #ffbd5a #315221 #8cad52 #311800 #634a29 #ad8463 #ffdea5",
     "#633918 #c67b4a #8c4221 #4a2110 #180800 #ffffff #bdbdbd #848484 #525252 #313131 #181818 #000000",
     "#ce0000 #ffd6a5 #f79442 #b54a21 #5a2910 #a5a5a5 #636363 #393939 #e78c42 #b56321 #6b2900 #000000",
-    "#ce0000 #ffb56b #f77331 #ad4a21 #4a2110 #a5a5a5 #636363 #393939 #ef944a #bd6b21 #7b3908 #311800"
+    "#ce0000 #ffb56b #f77331 #ad4a21 #4a2110 #a5a5a5 #636363 #393939 #ef944a #bd6b21 #7b3908 #311800",
+    "#ffff00 #efad5a #bd6b21 #ff7b73 #a53121 #213918 #527b42 #94b55a #733100 #bd6300 #de8c18 #ffbd5a"
   ],
   "frames": {
     "fish small": {
@@ -510,6 +511,15 @@
         "head": { "at": [8, -12], "type": "eel" }
       },
       "order": ["horn", "crest", "head", "crest", "legs", "body"]
+    },
+    "mermaid": {
+      "weight": 3,
+      "habitat": "water",
+      "joints": {
+        "body": { "at": [0, 0], "type": "mermaid" },
+        "head": { "at": [7, -10], "type": "wide" }
+      },
+      "order": ["horn", "crest", "head", "crest", "body"]
     }
   },
   "parts": {
@@ -909,6 +919,14 @@
         "pieces": [
           { "sx": 366, "sy": 567, "w": 16, "h": 15, "x": -24, "y": -17 },
           { "sx": 349, "sy": 567, "w": 16, "h": 15, "x": -8, "y": -17 }
+        ]
+      },
+      "Fish/Final Ocean 4": {
+        "fits": ["mermaid"],
+        "pieces": [
+          { "sx": 17, "sy": 826, "w": 16, "h": 13, "x": -8, "y": -15 },
+          { "sx": 83, "sy": 1067, "w": 11, "h": 6, "x": -2, "y": -6 },
+          { "sx": 489, "sy": 961, "w": 15, "h": 11, "x": -23, "y": -13 }
         ]
       },
       "Reptile/Elephant": {
@@ -1908,6 +1926,10 @@
       "Fish/Final Ocean 3": {
         "fits": ["wide", "eel"],
         "pieces": [{ "sx": 30, "sy": 840, "w": 14, "h": 13, "x": 0, "y": -5 }]
+      },
+      "Fish/Final Ocean 4": {
+        "fits": ["wide", "narrow", "human", "eel"],
+        "pieces": [{ "sx": 165, "sy": 922, "w": 13, "h": 12, "x": 0, "y": -5 }]
       },
       "Fish/Kuraselache": {
         "fits": ["wide", "eel"],
